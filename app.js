@@ -67,11 +67,24 @@ function startTr(dur = 950) {
 }
 const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
 const GAIT = 1.7; // s per cycle
+// fixed work cell: reach-in / dwell / lift-out loop (6 s) instead of a bare sine — eased, continuous, no steps
+const FIXED_T = 6;
+// hand loops: 150 cached curl poses per 5 s loop (30 steps/s, was 96 → 19 steps/s and visibly stepped); all are pre-warmed
+const HAND_STEPS = 150;
+function fixedWave(time) { const p = time / FIXED_T % 1, a = smooth(0, .35, p) - smooth(.55, .9, p);
+  return [a * .14, a * .2, -a * .12]; }
+// wheeled / wheel-leg: forward speed (mm/s). The floor scrolls back at exactly this speed and the wheels
+// turn at speed / radius, so tread marks never slip against the floor.
+const ROLL_V = 280, WHEEL_R = 92, ROLL_Q = Math.PI * 2 / 120;
 const STRIDE = 300 / .6; // floor travel per gait cycle — stance foot moves back at exactly this speed, so the floor moves with it (feet planted)
 const HIPSG = (() => { const o = {}; for (const s_ of ['R', 'L']) { const q0 = RB.restPose(), q1 = { ...q0, [`hip${s_}.a`]: .02 }, a = RB.xfPoint(RB.jointsOf(q0)['an' + s_], RB.PIV['an' + s_]), b = RB.xfPoint(RB.jointsOf(q1)['an' + s_], RB.PIV['an' + s_]); o[s_] = Math.sign(b[0] - a[0]) || 1; } return o; })();
 function floorMarks() {
-  const wb = S.w?.biped || 0; if (wb < .02) return '';
-  const ph = S.phase, off = (STRIDE * ph) % 250; let s = '';
+  const wb0 = S.w?.biped || 0, wr = Math.max(S.w?.wheeled || 0, S.w?.wheel_leg || 0), wb = Math.max(wb0, wr); if (wb < .02) return '';
+  const ph = S.phase, off = (wb0 >= wr ? STRIDE * ph : (S.travel || 0)) % 250; let s = '';
+  if (wr > .02) { // tyre tracks under the wheels (wheel-leg x=±96, wheeled base x=±206) with short dashes that scroll with the floor
+    const xs = (S.w.wheeled || 0) > (S.w.wheel_leg || 0) ? [-206, 206] : [-96, 96];
+    for (const x of xs) for (let k = -6; k <= 6; k++) { const y0 = k * 125 - ((S.travel || 0) % 125), a = wr * Math.max(0, 1 - Math.abs(y0) / 900); if (a < .03) continue;
+      s += `<path class="iso-line" d="M${P(iso([x, y0, 0]))}L${P(iso([x, y0 + 60, 0]))}" style="opacity:${f(a * .7)};stroke-width:2.2"/>`; } }
   for (let k = -4; k <= 4; k++) { const y = k * 250 - off, a = wb * Math.max(0, 1 - Math.abs(y) / 1050); if (a < .02) continue;
     s += `<path class="iso-line" d="M${P(iso([-330, y, 0]))}L${P(iso([330, y, 0]))}" style="opacity:${f(a * .55)}" stroke-dasharray="6 7"/>`; }
   for (const [s_, x, o] of [['R', 96, 0], ['L', -96, .5]]) { const p = (ph + o) % 1;
@@ -121,7 +134,7 @@ const DEMOS = {
   'hand.tendon': 5, 'hand.linkage': 5, 'hand.geared': 5, 'hand.gripper': 5,
   'actuation.rotary': 6, 'actuation.linear': 5,
   'perception.environment': 6, 'perception.contact': 5, 'perception.proprioception': 6,
-  'body.wheel_leg': 6, 'body.fixed': 6, 'body.biped': 1.7,
+  'body.wheeled': 4, 'body.wheel_leg': 6, 'body.fixed': 6, 'body.biped': 1.7,
   'control.execution': 4, 'power.supply': 4,
 };
 function demoRunning() { return !S.paused && !document.hidden && sheet.classList.contains('hide'); }
@@ -130,7 +143,10 @@ function demoFrame(dt) {
   if (!duration || !demoRunning() || S.anim || S.tr) return false;
   if (t === 'control.execution' || t === 'power.supply') return false; // signal flow runs in CSS
   S.demoTime += dt;
-  const phase = Math.floor((S.demoTime / duration % 1) * 96) / 96;
+  // Hand curls are cached per curl value, so they keep a finite pose set; every other demo runs on a
+  // continuous phase (poses are already quantised inside the renderer, the affine warp fills the gap).
+  // The old 96-step floor made 6 s loops advance at 16 steps/s, which read as stutter (arm work cell).
+  const raw = S.demoTime / duration % 1, phase = S.view === 'hand' ? Math.floor(raw * HAND_STEPS) / HAND_STEPS : t.startsWith('body.') ? raw : Math.floor(raw * 240) / 240;
   const cycle = (1 - Math.cos(phase * Math.PI * 2)) / 2;
   const value = t === 'actuation.rotary' ? phase * 2 : .06 + .72 * cycle;
   S.t[t] = Number(value.toFixed(3));
@@ -146,7 +162,7 @@ function playbackUI() {
 function poseFrame(now, dt) {
   const playing = demoFrame(dt);
   const tg = routeTarget();
-  if (S.view === 'body' && S.sel.body === 'body.fixed') { const wave = Math.sin(Math.floor((S.demoTime / 6 % 1) * 96) / 96 * Math.PI * 2); tg.q['shR.f'] += wave * .10; tg.q.elR += wave * .12; }
+  if (S.view === 'body' && S.sel.body === 'body.fixed') { const wv = fixedWave(S.demoTime); tg.q['shR.f'] += wv[0]; tg.q.elR += wv[1]; tg.q['wrR.p'] += wv[2]; }
   if (S.tr) { const k_ = Math.min(1, (now - S.tr.t0) / S.tr.dur), e = easeIO(k_);
     for (const k2 of DK) S.qb[k2] = lerp(S.tr.q0[k2], tg.q[k2], e);
     for (const k2 in W0) S.w[k2] = lerp(S.tr.w0[k2], tg.w[k2], e);
@@ -156,6 +172,9 @@ function poseFrame(now, dt) {
   let moving = !!S.tr || playing;
   for (let i = 0; i < 5; i++) { const d = S.fing[i] - S.fingC[i]; if (Math.abs(d) > 1e-4) { S.fingC[i] += d * damp; moving = true; } else S.fingC[i] = S.fing[i]; }
   if (S.w.biped > 0) { if (demoRunning() && !S.anim && !S.tr) { S.phase = (S.phase + dt / GAIT) % 1; moving = true; } }
+  const wr = Math.max(S.w.wheeled, S.w.wheel_leg);
+  if (wr > 0 && demoRunning() && !S.anim) { S.travel = ((S.travel || 0) + ROLL_V * dt * smooth(.6, 1, wr)) % 60000; moving = true; }
+  S.rollQ = wr > 0 ? Math.round((((S.travel || 0) / WHEEL_R) % (Math.PI * 2)) / ROLL_Q) * ROLL_Q % (Math.PI * 2) : 0;
   const { q, mod } = composeQ(S.qb, {}, S.fingC, S.w, S.phase, S.t);
   // idle: breathing (chest rise) + weight shift — pure translations, so cached geometry is reused
   if (S.view === 'over' && demoRunning() && !RM.matches && !S.tr && !S.anim) {
@@ -185,6 +204,10 @@ function queueWarm() {
       for (const k2 of DK) qb[k2] = lerp(rest[k2], tg.q[k2], e); for (const k2 in W0) w[k2] = lerp(0, tg.w[k2], e);
       WARM.push({ qb, w, hand: d.id === 'hand' ? t : 'hand.tendon', phase: 0, hv: d.id === 'hand', T }); }
     if (t === 'body.biped') for (let i = 0; i < 160; i++) WARM.push({ qb: tg.q, w: tg.w, hand: "hand.tendon", phase: i / 160, T });
+    if (d.id === 'hand') for (let i = 0; i < HAND_STEPS; i++) { const c = Number((.06 + .72 * (1 - Math.cos(i / HAND_STEPS * Math.PI * 2)) / 2).toFixed(3)); WARM.push({ qb: tg.q, w: tg.w, hand: t, phase: 0, hv: true, T, curl: c, grip: c }); }
+    if (t === 'body.fixed') for (let i = 0; i < 120; i++) { const wv = fixedWave(i / 120 * FIXED_T), qb = { ...tg.q }; qb['shR.f'] += wv[0]; qb.elR += wv[1]; qb['wrR.p'] += wv[2]; WARM.push({ qb, w: tg.w, hand: 'hand.tendon', phase: 0, T }); }
+    if (t === 'body.wheel_leg') for (let i = 0; i < 60; i++) WARM.push({ qb: tg.q, w: tg.w, hand: 'hand.tendon', phase: 0, T: { ...T, 'body.wheel_leg': .06 + .72 * (1 - Math.cos(i / 60 * Math.PI * 2)) / 2 } });
+    if (t === 'body.wheeled' || t === 'body.wheel_leg') for (let i = 0; i < 120; i++) WARM.push({ qb: tg.q, w: tg.w, hand: 'hand.tendon', phase: 0, T, roll: i * ROLL_Q });
   }
   S.view = saveV; S.sel = saveSel; Object.assign(S.sel, saveSel);
   pumpWarm();
@@ -196,8 +219,8 @@ function pumpWarm() {
     const t0 = performance.now();
     while ((WARM.length || PARSEQ.size) && !S.tr && performance.now() - t0 < Math.max(3, Math.min(7, dl.timeRemaining() - 3))) {
       if (!WARM.length) { const [vk, svg] = PARSEQ.entries().next().value; PARSEQ.delete(vk); if (!VC.has(vk)) { const c = document.createElementNS(SVGNS, 'g'); c.innerHTML = svg; VC.set(vk, c); } continue; }
-      const it = WARM[0], curl = Array(5).fill(.06), r = composeQ(it.qb, {}, curl, it.w, it.phase, it.T);
-      const q0 = { ...r.q, 'root.x': 0, 'root.y': 0, 'root.z': 0 }, o = { mod: r.mod, handMode: it.hand, curl, grip: .06, budget: 3 };
+      const it = WARM[0], curl = Array(5).fill(it.curl ?? .06), r = composeQ(it.qb, {}, curl, it.w, it.phase, it.T);
+      const q0 = { ...r.q, 'root.x': 0, 'root.y': 0, 'root.z': 0 }, o = { mod: r.mod, handMode: it.hand, curl, grip: it.grip ?? .06, budget: 3, roll: it.roll || 0 };
       const done = RB.warmPose(q0, o);
       if (done) { WARM.shift(); // also pre-parse the keyframe DOM so the first real transition does no HTML parsing
         for (const x of RB.posedItems(q0, o)) { const vk = x.id + '|' + x.ver; if (!VC.has(vk)) PARSEQ.set(vk, x.svg); } }
@@ -286,7 +309,7 @@ function paint() {
   const RT = [S.q['root.x'], S.q['root.y'], S.q['root.z']], q0 = { ...S.q, 'root.x': 0, 'root.y': 0, 'root.z': 0 }, mod0 = { ...S.mod };
   if (mod0.worktable) { const o = mod0.worktable.off || [0, 0, 0]; mod0.worktable = { ...mod0.worktable, off: o.map((v, i) => v - RT[i]) }; }
   { const a = iso(RT), b = iso([0, 0, 0]), tr = `translate(${f(a[0] - b[0])} ${f(a[1] - b[1])})`; if (robot._tr !== tr) { robot.setAttribute('transform', tr); robot._tr = tr; } }
-  const items = RB.posedItems(q0, { mod: mod0, handMode: d?.id === 'hand' ? sel : 'hand.tendon', curl: S.fingC, grip: S.view === 'hand' ? S.t['hand.gripper'] : .3, panel: d?.id === 'chest' ? e : 0, lazy: true, low: (n) => !!(d && e > .5 && !(FOCUSSEG[d.id] || /^$/).test(n)) });
+  const items = RB.posedItems(q0, { mod: mod0, handMode: d?.id === 'hand' ? sel : 'hand.tendon', curl: S.fingC, grip: S.view === 'hand' ? S.t['hand.gripper'] : .3, panel: d?.id === 'chest' ? e : 0, roll: S.rollQ || 0, lazy: true, low: (n) => !!(d && e > .5 && !(FOCUSSEG[d.id] || /^$/).test(n)) });
   const _t1 = performance.now(); syncRobot(items, opOf); const _t2 = performance.now();
   robot.querySelectorAll('[data-g]').forEach((g) => g.classList.toggle('hl', !!(hlS && hlS.has(g.dataset.seg))));
   const lv = focusSVG(d, e); const _t3 = performance.now(); if (lv !== liveLast) { $('live').innerHTML = lv; liveLast = lv; }
