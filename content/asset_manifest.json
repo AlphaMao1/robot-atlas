@@ -1,0 +1,55 @@
+{
+  "updated_at": "2026-10-17",
+  "current_plan": "content/content_plan.md",
+  "workspace": ".",
+  "product_version": "v8.2 autoplay",
+  "local_app_path": ".",
+  "local_preview": "http://127.0.0.1:8000/",
+  "cloud_run": {
+    "repository": "https://github.com/AlphaMao1/robot-atlas",
+    "command": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "url": "http://127.0.0.1:8000/"
+  },
+  "full_research_pack": "https://drive.google.com/file/d/16jHmKqkvvgETz_Ymu168e8o1rw6aaUpy/view",
+  "source_spec": "https://docs.google.com/document/d/1fsU8JfhtMIHOIi8FnJc-_zAqp-wqiXx7ws6idsv2-1M/edit",
+  "storyboard_template": "https://docs.google.com/spreadsheets/d/1tMXf3ldZUxkOxtAHKBbNb9eQCQJj4X-G7VqT21Rs2Ng/edit",
+  "current_script": {
+    "url": null,
+    "version": null,
+    "status": "not_written",
+    "planned_format": "3x4",
+    "target_seconds": 50,
+    "commercial": false
+  },
+  "assets": [
+    {
+      "file": "assets/v8.2-system.png",
+      "version": "v8.2",
+      "use": "整机入口现状参考，不代替录屏"
+    },
+    {
+      "file": "assets/v8.1-company-card-reference.png",
+      "version": "v8.1 fixed",
+      "use": "公司卡视觉参考；最终片段录v8.2"
+    },
+    {
+      "file": "assets/v8.1-wheel-leg-reference.png",
+      "version": "v8.1 fixed",
+      "use": "局部视觉参考；最终片段录v8.2"
+    }
+  ],
+  "recordings": [],
+  "voiceover": null,
+  "public_demo_url": null,
+  "facts": {
+    "companies": 153,
+    "technical_topics": 27,
+    "company_technical_links": 350,
+    "navigation_entries": 9,
+    "robot_makers": 58,
+    "supporting_integrators": 3
+  },
+  "data_notes": "company_cards/details/links为10月17日研究内容快照；当前入口归属使用runtime_navigation.json与v8.2 data.js，旧研究JSON导航不能覆盖新入口。company_examples直接摘自当前运行数据。",
+  "canonical_storage": "github",
+  "repository": "https://github.com/AlphaMao1/robot-atlas"
+}

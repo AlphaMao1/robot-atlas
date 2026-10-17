@@ -1,0 +1,1097 @@
+{
+ "nvidia": {
+  "name": "英伟达",
+  "domain": "nvidia.com",
+  "confidence": "H",
+  "file": "logos/nvidia.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "google-deepmind": {
+  "name": "谷歌 DeepMind",
+  "domain": "deepmind.google",
+  "confidence": "H",
+  "file": "logos/google-deepmind.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "tesla-optimus": {
+  "name": "特斯拉 Optimus",
+  "domain": "tesla.com",
+  "confidence": "H",
+  "file_dropped": "logos/tesla-optimus.png",
+  "verified": false,
+  "note": "Tesla branding excluded from UI by design rule"
+ },
+ "openai": {
+  "name": "OpenAI",
+  "domain": "openai.com",
+  "confidence": "H",
+  "file": "logos/openai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "catl": {
+  "name": "宁德时代",
+  "domain": "catl.com",
+  "confidence": "H",
+  "file": "logos/catl.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "qualcomm": {
+  "name": "高通",
+  "domain": "qualcomm.com",
+  "confidence": "H",
+  "file": "logos/qualcomm.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "abb-robotics": {
+  "name": "ABB 机器人",
+  "domain": "abb.com",
+  "confidence": "H",
+  "file": "logos/abb-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "midea": {
+  "name": "美的",
+  "domain": "midea.com",
+  "confidence": "H",
+  "file": "logos/midea.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "xiaomi-robotics": {
+  "name": "小米",
+  "domain": "mi.com",
+  "confidence": "H",
+  "file": "logos/xiaomi-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "figure-ai": {
+  "name": "Figure AI",
+  "domain": "figure.ai",
+  "confidence": "H",
+  "file": "logos/figure-ai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "scale-ai": {
+  "name": "Scale AI",
+  "domain": "scale.com",
+  "confidence": "H",
+  "file": "logos/scale-ai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "unitree": {
+  "name": "宇树科技",
+  "domain": "unitree.com",
+  "confidence": "H",
+  "file": "logos/unitree.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "lg-electronics": {
+  "name": "LG 电子",
+  "domain": "lg.com",
+  "confidence": "H",
+  "file": "logos/lg-electronics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "sanhua": {
+  "name": "三花智控",
+  "domain": "zjshc.com",
+  "confidence": "M",
+  "file": "logos/sanhua.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "skild-ai": {
+  "name": "Skild AI",
+  "domain": "skild.ai",
+  "confidence": "H",
+  "file": "logos/skild-ai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "kawasaki-robotics": {
+  "name": "川崎机器人",
+  "domain": "kawasakirobotics.com",
+  "confidence": "M",
+  "file": "logos/kawasaki-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "hugging-face": {
+  "name": "Hugging Face",
+  "domain": "huggingface.co",
+  "confidence": "H",
+  "file": "logos/hugging-face.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "tuopu": {
+  "name": "拓普集团",
+  "domain": "tuopu.com",
+  "confidence": "M",
+  "file_dropped": "logos/tuopu.png",
+  "verified": false,
+  "note": "site not reachable"
+ },
+ "world-labs": {
+  "name": "World Labs",
+  "domain": "worldlabs.ai",
+  "confidence": "H",
+  "file": "logos/world-labs.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "horizon-robotics": {
+  "name": "地平线",
+  "domain": "horizon.auto",
+  "confidence": "M",
+  "file": "logos/horizon-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "leaderdrive": {
+  "name": "绿的谐波",
+  "domain": "leaderdrive.com",
+  "confidence": "M",
+  "file": "logos/leaderdrive.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "xpeng-iron": {
+  "name": "小鹏 IRON",
+  "domain": "xpeng.com",
+  "confidence": "H",
+  "file": "logos/xpeng-iron.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "agibot": {
+  "name": "智元机器人",
+  "domain": "agibot.com",
+  "confidence": "H",
+  "file": "logos/agibot.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "neura-robotics": {
+  "name": "NEURA Robotics",
+  "domain": "neura-robotics.com",
+  "confidence": "H",
+  "file": "logos/neura-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "schaeffler": {
+  "name": "舍弗勒",
+  "domain": "schaeffler.com",
+  "confidence": "H",
+  "verified": false
+ },
+ "rainbow-robotics": {
+  "name": "Rainbow Robotics",
+  "domain": "rainbow-robotics.com",
+  "confidence": "H",
+  "file": "logos/rainbow-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "general-intuition": {
+  "name": "General Intuition",
+  "domain": "generalintuition.com",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "physical-intelligence": {
+  "name": "Physical Intelligence",
+  "domain": "physicalintelligence.company",
+  "confidence": "H",
+  "file": "logos/physical-intelligence.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "apptronik": {
+  "name": "Apptronik",
+  "domain": "apptronik.com",
+  "confidence": "H",
+  "file": "logos/apptronik.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "orbbec": {
+  "name": "奥比中光",
+  "domain": "orbbec.com",
+  "confidence": "H",
+  "file": "logos/orbbec.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "ubtech": {
+  "name": "优必选",
+  "domain": "ubtrobot.com",
+  "confidence": "H",
+  "file": "logos/ubtech.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "harmonic-drive-systems": {
+  "name": "哈默纳科",
+  "domain": "harmonicdrive.net",
+  "confidence": "H",
+  "verified": false
+ },
+ "nabtesco": {
+  "name": "纳博特斯克",
+  "domain": "nabtesco.com",
+  "confidence": "H",
+  "file": "logos/nabtesco.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "mind-robotics": {
+  "name": "Mind Robotics",
+  "verified": false
+ },
+ "sharpa": {
+  "name": "Sharpa",
+  "domain": "sharpa.com",
+  "confidence": "M",
+  "file": "logos/sharpa.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "ouster": {
+  "name": "Ouster",
+  "domain": "ouster.com",
+  "confidence": "H",
+  "file": "logos/ouster.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "siasun": {
+  "name": "新松机器人",
+  "domain": "siasun.com",
+  "confidence": "H",
+  "file": "logos/siasun.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "generalist-ai": {
+  "name": "Generalist AI",
+  "domain": "generalistai.com",
+  "confidence": "M",
+  "file": "logos/generalist-ai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "linkerhand": {
+  "name": "灵心巧手",
+  "domain": "linkerbot.cn",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "galbot": {
+  "name": "银河通用",
+  "domain": "galbot.com",
+  "confidence": "M",
+  "file": "logos/galbot.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "ai2-robotics": {
+  "name": "智平方",
+  "domain": "ai2robotics.com",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "x2-robotics": {
+  "name": "自变量机器人",
+  "domain": "x2robot.com",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "galaxea-ai": {
+  "name": "星海图",
+  "domain": "galaxea.ai",
+  "confidence": "M",
+  "file_dropped": "logos/galaxea-ai.png",
+  "verified": false,
+  "note": "site not reachable"
+ },
+ "agility-robotics": {
+  "name": "Agility Robotics",
+  "domain": "agilityrobotics.com",
+  "confidence": "H",
+  "file": "logos/agility-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "limx-dynamics": {
+  "name": "逐际动力",
+  "domain": "limxdynamics.com",
+  "confidence": "H",
+  "file": "logos/limx-dynamics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "astribot": {
+  "name": "星尘智能",
+  "domain": "astribot.com",
+  "confidence": "M",
+  "file": "logos/astribot.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "hesai": {
+  "name": "禾赛科技",
+  "domain": "hesaitech.com",
+  "confidence": "H",
+  "file": "logos/hesai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "fieldai": {
+  "name": "FieldAI",
+  "domain": "fieldai.com",
+  "confidence": "M",
+  "file": "logos/fieldai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "lightwheel": {
+  "name": "光轮智能",
+  "domain": "lightwheel.ai",
+  "confidence": "M",
+  "file": "logos/lightwheel.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "sudo-ai": {
+  "name": "苏度科技",
+  "verified": false
+ },
+ "tars-robotics": {
+  "name": "它石智航",
+  "verified": false
+ },
+ "rhoda-ai": {
+  "name": "Rhoda AI",
+  "verified": false
+ },
+ "dexterity": {
+  "name": "Dexterity",
+  "domain": "dexterity.ai",
+  "confidence": "H",
+  "file": "logos/dexterity.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "pudu-robotics": {
+  "name": "普渡机器人",
+  "domain": "pudurobotics.com",
+  "confidence": "H",
+  "file": "logos/pudu-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "paxini": {
+  "name": "帕西尼",
+  "domain": "paxini.com",
+  "confidence": "M",
+  "file": "logos/paxini.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "tianji-robotics": {
+  "name": "天机智能",
+  "verified": false
+ },
+ "engineai": {
+  "name": "众擎机器人",
+  "domain": "engineai.com.cn",
+  "confidence": "M",
+  "file": "logos/engineai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "robotera": {
+  "name": "星动纪元",
+  "domain": "robotera.com",
+  "confidence": "M",
+  "file": "logos/robotera.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "spirit-ai": {
+  "name": "千寻智能",
+  "domain": "spirit-ai.com",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "humanoid": {
+  "name": "Humanoid",
+  "domain": "thehumanoid.ai",
+  "confidence": "M",
+  "file": "logos/humanoid.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "fourier-intelligence": {
+  "name": "傅利叶",
+  "domain": "fftai.com",
+  "confidence": "M",
+  "file": "logos/fourier-intelligence.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "boston-dynamics": {
+  "name": "波士顿动力",
+  "domain": "bostondynamics.com",
+  "confidence": "H",
+  "file": "logos/boston-dynamics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "agile-robots": {
+  "name": "思灵机器人",
+  "domain": "agile-robots.com",
+  "confidence": "H",
+  "file": "logos/agile-robots.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "flexiv": {
+  "name": "非夕科技",
+  "domain": "flexiv.com",
+  "confidence": "H",
+  "file": "logos/flexiv.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "robosense": {
+  "name": "速腾聚创",
+  "domain": "robosense.ai",
+  "confidence": "H",
+  "file": "logos/robosense.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "dyna-robotics": {
+  "name": "达纳灵动",
+  "domain": "dyna.co",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "the-bot-company": {
+  "name": "The Bot Company",
+  "verified": false
+ },
+ "realsense": {
+  "name": "RealSense",
+  "domain": "realsenseai.com",
+  "confidence": "M",
+  "file": "logos/realsense.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "universal-robots": {
+  "name": "优傲机器人",
+  "domain": "universal-robots.com",
+  "confidence": "H",
+  "file": "logos/universal-robots.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "ati-industrial-automation": {
+  "name": "ATI",
+  "domain": "ati-ia.com",
+  "confidence": "H",
+  "verified": false
+ },
+ "one-x": {
+  "name": "1X",
+  "domain": "1x.tech",
+  "confidence": "H",
+  "file": "logos/one-x.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "build-ai": {
+  "name": "Build AI",
+  "verified": false
+ },
+ "enchanted-tools": {
+  "name": "Enchanted Tools",
+  "domain": "enchanted.tools",
+  "confidence": "M",
+  "file": "logos/enchanted-tools.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "gelsight": {
+  "name": "GelSight",
+  "domain": "gelsight.com",
+  "confidence": "H",
+  "file": "logos/gelsight.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "genesis-ai": {
+  "name": "Genesis AI",
+  "domain": "genesis-ai.company",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "gxo": {
+  "name": "GXO",
+  "domain": "gxo.com",
+  "confidence": "H",
+  "file": "logos/gxo.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "kinetic-blocks": {
+  "name": "Kinetic Blocks",
+  "verified": false
+ },
+ "maxon": {
+  "name": "maxon",
+  "domain": "maxongroup.com",
+  "confidence": "H",
+  "file": "logos/maxon.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "mercado-libre": {
+  "name": "Mercado Libre",
+  "domain": "mercadolibre.com",
+  "confidence": "H",
+  "file": "logos/mercado-libre.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "monster-laundry": {
+  "name": "Monster Laundry",
+  "verified": false
+ },
+ "onrobot": {
+  "name": "OnRobot",
+  "domain": "onrobot.com",
+  "confidence": "H",
+  "file": "logos/onrobot.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "psyonic": {
+  "name": "PSYONIC",
+  "domain": "psyonic.io",
+  "confidence": "H",
+  "file": "logos/psyonic.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "rivian": {
+  "name": "Rivian",
+  "domain": "rivian.com",
+  "confidence": "H",
+  "file": "logos/rivian.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "robotiq": {
+  "name": "Robotiq",
+  "domain": "robotiq.com",
+  "confidence": "H",
+  "file": "logos/robotiq.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "sanmina": {
+  "name": "Sanmina",
+  "domain": "sanmina.com",
+  "confidence": "H",
+  "file": "logos/sanmina.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "sfa": {
+  "name": "SFA",
+  "domain": "sfa.co.kr",
+  "confidence": "M",
+  "verified": false
+ },
+ "shadow-robot": {
+  "name": "Shadow Robot",
+  "domain": "shadowrobot.com",
+  "confidence": "H",
+  "file": "logos/shadow-robot.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "standard-intelligence": {
+  "name": "Standard Intelligence",
+  "verified": false
+ },
+ "sunday-robotics": {
+  "name": "Sunday",
+  "verified": false
+ },
+ "trossen-robotics": {
+  "name": "Trossen Robotics",
+  "domain": "trossenrobotics.com",
+  "confidence": "H",
+  "file": "logos/trossen-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "toyota": {
+  "name": "丰田",
+  "domain": "global.toyota",
+  "confidence": "H",
+  "file_dropped": "logos/toyota.png",
+  "verified": false,
+  "note": "site title not confirmed; favicon not the Toyota mark"
+ },
+ "dexmal": {
+  "name": "原力灵机",
+  "domain": "dexmal.com",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "coco-healthcare": {
+  "name": "可靠股份",
+  "verified": false
+ },
+ "inspire-robots": {
+  "name": "因时机器人",
+  "domain": "inspire-robots.com",
+  "confidence": "M",
+  "file": "logos/inspire-robots.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "ace-robotics": {
+  "name": "大晓机器人",
+  "verified": false
+ },
+ "mercedes-benz": {
+  "name": "奔驰",
+  "domain": "mercedes-benz.com",
+  "confidence": "H",
+  "file": "logos/mercedes-benz.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "bmw": {
+  "name": "宝马",
+  "domain": "bmw.com",
+  "confidence": "H",
+  "file": "logos/bmw.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "foxconn": {
+  "name": "富士康",
+  "domain": "foxconn.com",
+  "confidence": "H",
+  "file_dropped": "logos/foxconn.png",
+  "verified": false,
+  "note": "site not reachable for verification"
+ },
+ "hitachi": {
+  "name": "日立",
+  "domain": "hitachi.com",
+  "confidence": "H",
+  "file": "logos/hitachi.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "noetix-robotics": {
+  "name": "松延动力",
+  "verified": false
+ },
+ "byd": {
+  "name": "比亚迪",
+  "domain": "byd.com",
+  "confidence": "H",
+  "file": "logos/byd.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "archon-robotics": {
+  "name": "源策未来",
+  "verified": false
+ },
+ "hyundai": {
+  "name": "现代汽车",
+  "domain": "hyundai.com",
+  "confidence": "H",
+  "file": "logos/hyundai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "noematrix": {
+  "name": "穹彻智能",
+  "verified": false
+ },
+ "fedex": {
+  "name": "联邦快递",
+  "domain": "fedex.com",
+  "confidence": "H",
+  "file": "logos/fedex.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "wuji-robotics": {
+  "name": "舞肌科技",
+  "verified": false
+ },
+ "robbyant": {
+  "name": "蚂蚁灵波",
+  "verified": false
+ },
+ "schunk": {
+  "name": "雄克",
+  "domain": "schunk.com",
+  "confidence": "H",
+  "verified": false
+ },
+ "magiclab": {
+  "name": "魔法原子",
+  "verified": false
+ },
+ "din-tai-fung": {
+  "name": "鼎泰丰",
+  "domain": "dintaifung.com.tw",
+  "confidence": "H",
+  "verified": false
+ },
+ "rlwrld": {
+  "name": "RLWRLD",
+  "domain": "rlwrld.ai",
+  "confidence": "M",
+  "file": "logos/rlwrld.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "sanctuary-ai": {
+  "name": "Sanctuary AI",
+  "domain": "sanctuary.ai",
+  "confidence": "H",
+  "file": "logos/sanctuary-ai.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "covariant": {
+  "name": "Covariant",
+  "domain": "covariant.ai",
+  "confidence": "H",
+  "verified": false
+ },
+ "intrinsic": {
+  "name": "Intrinsic",
+  "domain": "intrinsic.ai",
+  "confidence": "H",
+  "file_dropped": "logos/intrinsic.png",
+  "verified": false,
+  "note": "mark not confirmed"
+ },
+ "sereact": {
+  "name": "Sereact",
+  "domain": "sereact.ai",
+  "confidence": "H",
+  "file": "logos/sereact.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "nomagic": {
+  "name": "Nomagic",
+  "domain": "nomagic.ai",
+  "confidence": "H",
+  "file": "logos/nomagic.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "mujin": {
+  "name": "Mujin",
+  "domain": "mujin-corp.com",
+  "confidence": "M",
+  "file": "logos/mujin.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "realtime-robotics": {
+  "name": "Realtime Robotics",
+  "domain": "rtr.ai",
+  "confidence": "H",
+  "file": "logos/realtime-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "micropsi-industries": {
+  "name": "Micropsi Industries",
+  "domain": "micropsi-industries.com",
+  "confidence": "H",
+  "file": "logos/micropsi-industries.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "inbolt": {
+  "name": "Inbolt",
+  "domain": "inbolt.com",
+  "confidence": "M",
+  "file": "logos/inbolt.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "wandelbots": {
+  "name": "Wandelbots",
+  "domain": "wandelbots.com",
+  "confidence": "H",
+  "file": "logos/wandelbots.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "mimic-robotics": {
+  "name": "mimic robotics",
+  "domain": "mimicrobotics.com",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "wayve": {
+  "name": "Wayve",
+  "domain": "wayve.ai",
+  "confidence": "H",
+  "file": "logos/wayve.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "waabi": {
+  "name": "Waabi",
+  "domain": "waabi.ai",
+  "confidence": "H",
+  "file": "logos/waabi.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "decart": {
+  "name": "Decart",
+  "domain": "decart.ai",
+  "confidence": "M",
+  "file": "logos/decart.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "giga-ai": {
+  "name": "极佳视界",
+  "verified": false
+ },
+ "psibot": {
+  "name": "灵初智能",
+  "verified": false
+ },
+ "unbounded-dynamics": {
+  "name": "无界动力",
+  "verified": false
+ },
+ "xyz-eai": {
+  "name": "星源智",
+  "verified": false
+ },
+ "amazon-robotics": {
+  "name": "Amazon Robotics",
+  "domain": "amazon.com",
+  "confidence": "M",
+  "file_dropped": "logos/amazon-robotics.png",
+  "verified": false,
+  "note": "amazon.com not verifiable (bot wall); retail mark not robotics"
+ },
+ "beckhoff": {
+  "name": "倍福 Beckhoff",
+  "domain": "beckhoff.com",
+  "confidence": "H",
+  "file": "logos/beckhoff.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "bosch-rexroth": {
+  "name": "博世力士乐",
+  "domain": "boschrexroth.com",
+  "confidence": "H",
+  "file": "logos/bosch-rexroth.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "br-industrial-automation": {
+  "name": "B&R 工业自动化",
+  "domain": "br-automation.com",
+  "confidence": "H",
+  "file": "logos/br-industrial-automation.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "siemens": {
+  "name": "西门子 Siemens",
+  "domain": "siemens.com",
+  "confidence": "H",
+  "file": "logos/siemens.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "kollmorgen": {
+  "name": "科尔摩根 Kollmorgen",
+  "domain": "kollmorgen.com",
+  "confidence": "H",
+  "verified": false
+ },
+ "elmo-motion-control": {
+  "name": "Elmo Motion Control",
+  "domain": "elmomc.com",
+  "confidence": "H",
+  "verified": false
+ },
+ "galil-motion-control": {
+  "name": "Galil Motion Control",
+  "domain": "galil.com",
+  "confidence": "H",
+  "file": "logos/galil-motion-control.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "acs-motion-control": {
+  "name": "ACS Motion Control",
+  "domain": "acsmotioncontrol.com",
+  "confidence": "H",
+  "file": "logos/acs-motion-control.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "acontis": {
+  "name": "acontis technologies",
+  "domain": "acontis.com",
+  "confidence": "H",
+  "file": "logos/acontis.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "yaskawa-electric": {
+  "name": "安川电机",
+  "domain": "yaskawa-global.com",
+  "confidence": "M",
+  "file": "logos/yaskawa-electric.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "moog": {
+  "name": "穆格 Moog",
+  "domain": "moog.com",
+  "confidence": "H",
+  "file": "logos/moog.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "novanta-celera-motion": {
+  "name": "Novanta / Celera Motion",
+  "domain": "novanta.com",
+  "confidence": "H",
+  "file": "logos/novanta-celera-motion.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "heidenhain": {
+  "name": "海德汉 HEIDENHAIN",
+  "domain": "heidenhain.com",
+  "confidence": "H",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "codesys-group": {
+  "name": "CODESYS Group",
+  "domain": "codesys.com",
+  "confidence": "H",
+  "file_dropped": "logos/codesys-group.png",
+  "verified": false,
+  "note": "site behind bot check"
+ },
+ "inovance": {
+  "name": "汇川技术",
+  "domain": "inovance.com",
+  "confidence": "H",
+  "verified": false
+ },
+ "leadshine": {
+  "name": "雷赛智能",
+  "domain": "leadshine.com",
+  "confidence": "H",
+  "file": "logos/leadshine.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "googol-technology": {
+  "name": "固高科技",
+  "domain": "googoltech.com",
+  "confidence": "M",
+  "verified": false
+ },
+ "estun": {
+  "name": "埃斯顿",
+  "domain": "estun.com",
+  "confidence": "H",
+  "verified": false
+ },
+ "hcfa": {
+  "name": "禾川科技",
+  "domain": "hcfa.cn",
+  "confidence": "L",
+  "file_dropped": "uncertain logo, monogram used",
+  "verified": false
+ },
+ "delta-electronics": {
+  "name": "台达电子",
+  "domain": "deltaww.com",
+  "confidence": "H",
+  "file": "logos/delta-electronics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "dh-robotics": {
+  "name": "大寰机器人",
+  "domain": "dh-robotics.com",
+  "confidence": "H",
+  "verified": false
+ },
+ "brainco": {
+  "name": "强脑科技 BrainCo",
+  "domain": "brainco.tech",
+  "confidence": "M",
+  "file": "logos/brainco.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ },
+ "wonik-robotics": {
+  "name": "Wonik Robotics",
+  "domain": "wonikrobotics.com",
+  "confidence": "M",
+  "file": "logos/wonik-robotics.png",
+  "verified": true,
+  "verify": "site title/name matched"
+ }
+}

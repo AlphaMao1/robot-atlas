@@ -1,0 +1,50 @@
+[
+  {
+    "file": "index.html",
+    "sha256": "1891decb0cb2c48baf592569093a755db2dd27ad43667b9e791097dffd73ad25"
+  },
+  {
+    "file": "style.css",
+    "sha256": "7327c68e73845773379215399cab48806902263fa5ca696bf2858bf383f872b8"
+  },
+  {
+    "file": "app.js",
+    "sha256": "b59547342869a6cecf137015ad675066cc3af1f4a6fab34906897997cb0d2fbd"
+  },
+  {
+    "file": "draw.js",
+    "sha256": "709ca3ebdf15d9d510c40325154a0420cfeb025aa090c12f278e641d266ee4dc"
+  },
+  {
+    "file": "data.js",
+    "sha256": "e4bba4f1f20fc269ece65c71443805e92b3fed8b7649dfda251ccf4fac9c229b"
+  },
+  {
+    "file": "logos.js",
+    "sha256": "47f0edb599efec0cf09557e5a25645d6327ab6bdc0a4f52b01282cada23122af"
+  },
+  {
+    "file": "robot.mjs",
+    "sha256": "6286ccb7afbffe5e68146a9d83a6ed4897dd7c246e1fe002a6de102ff4ac850c"
+  },
+  {
+    "file": "favicon.ico",
+    "sha256": "753c9d0f42194335ed1caf27c536d2818dd1994716e6ef1a06ae0cf87c5213af"
+  },
+  {
+    "file": "favicon.svg",
+    "sha256": "8feef9945f866e6589ec26bf59432c82aa88e46c7273e9450ca1a7687b447959"
+  },
+  {
+    "file": "geometry-regression.mjs",
+    "sha256": "1d65feb731c13d3409c98137fd52c0bb810b23a6e8927eaed89ac88c2a2d3d2d"
+  },
+  {
+    "file": "autoplay-regression.mjs",
+    "sha256": "fd7bdb5e88e164fe583b923b32222940524dbf76517dc4cbc41c51118f9a1db8"
+  },
+  {
+    "file": "AUTOPLAY_UPDATE.md",
+    "sha256": "5dbe23e1f53b7032e0ff94e793e781aadd0384dc32f01b7bf5637df1140e2bfd"
+  }
+]

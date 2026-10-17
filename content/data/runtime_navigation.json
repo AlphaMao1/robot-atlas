@@ -1,0 +1,527 @@
+{
+  "entries": [
+    {
+      "id": "system",
+      "name": "整机厂商",
+      "purpose": "整机产品与系统交付"
+    },
+    {
+      "id": "body",
+      "name": "移动与作业形态",
+      "purpose": "双足、轮式、轮足与固定式作业"
+    },
+    {
+      "id": "hand",
+      "name": "手与末端",
+      "purpose": "抓握和物体操作"
+    },
+    {
+      "id": "actuation",
+      "name": "关节与执行",
+      "purpose": "把能量变成运动"
+    },
+    {
+      "id": "perception",
+      "name": "感知",
+      "purpose": "观察环境、接触和自身状态"
+    },
+    {
+      "id": "decision",
+      "name": "大脑与模型",
+      "purpose": "理解任务、生成动作、建立世界表示"
+    },
+    {
+      "id": "control",
+      "name": "运动与控制",
+      "purpose": "把目标落实成协调、稳定的运动"
+    },
+    {
+      "id": "compute_power",
+      "name": "计算与能源",
+      "purpose": "为计算和运动提供运行基础"
+    },
+    {
+      "id": "learning",
+      "name": "学习与应用",
+      "purpose": "从经验中学习，并在真实任务中运行"
+    }
+  ],
+  "topics": [
+    {
+      "id": "body.biped",
+      "name": "双足移动",
+      "entry_id": "body",
+      "model_location": "腿与身体",
+      "input": "地形、目标位置及身体状态",
+      "process": [
+        "选择落脚位置",
+        "协调腿部关节与身体重心",
+        "根据姿态和接触反馈持续修正"
+      ],
+      "output": "位置与姿态变化",
+      "connection": "感知告诉它路在哪里，运动控制维持支撑，执行器完成落脚。",
+      "characteristic": "适合按人的尺度到达工作位置，平衡与落脚需要持续协调。"
+    },
+    {
+      "id": "body.wheeled",
+      "name": "轮式移动与操作",
+      "entry_id": "body",
+      "model_location": "底盘、腰与双臂",
+      "input": "目标位置、障碍物及操作目标",
+      "process": [
+        "底盘定位并接近工作位置",
+        "腰和机械臂调整可达范围",
+        "末端完成接触操作"
+      ],
+      "output": "移动和操作动作",
+      "connection": "导航连接环境感知，操作连接动作模型与手部。",
+      "characteristic": "平整地面上的移动效率较高，作业范围由底盘与上肢共同决定。"
+    },
+    {
+      "id": "body.wheel_leg",
+      "name": "轮足移动",
+      "entry_id": "body",
+      "model_location": "腿与轮",
+      "input": "地形、移动目标及关节状态",
+      "process": [
+        "车轮产生滚动",
+        "腿部调整高度与姿态",
+        "联合协调轮速、支撑和身体重心"
+      ],
+      "output": "滚动与腿部调整相结合的运动",
+      "connection": "连接环境感知、全身控制和旋转执行器。",
+      "characteristic": "把滚动效率与腿部姿态调整结合起来。"
+    },
+    {
+      "id": "body.fixed",
+      "name": "固定式机械臂与工作单元",
+      "entry_id": "body",
+      "model_location": "机械臂与作业空间",
+      "input": "工件位置、工艺目标和关节状态",
+      "process": [
+        "按任务确定工具姿态",
+        "计算关节运动",
+        "通过末端工具完成加工、抓取或装配"
+      ],
+      "output": "工具在工作空间中的运动",
+      "connection": "连接规划、力控、末端工具以及生产设备。",
+      "characteristic": "围绕任务安排臂长、载荷与工具，强调重复作业和系统集成。"
+    },
+    {
+      "id": "body.integration",
+      "name": "整机研发与集成",
+      "entry_id": "system",
+      "model_location": "整机",
+      "input": "任务要求、传感信息和各子系统状态",
+      "process": [
+        "组织本体、传感和执行系统",
+        "把任务转为可执行动作",
+        "协调各子系统并接收运行反馈"
+      ],
+      "output": "可执行任务的机器人系统",
+      "connection": "将感知、决策、控制、动力和末端连接成闭环。",
+      "characteristic": "整机能力来自部件和软件的配合，而非某一个单项参数。"
+    },
+    {
+      "id": "hand.tendon",
+      "name": "腱绳传动",
+      "entry_id": "hand",
+      "model_location": "手指与驱动端",
+      "input": "电机运动与抓握目标",
+      "process": [
+        "驱动端收放腱绳",
+        "导向和力臂把拉力传到关节",
+        "指节运动并调整接触"
+      ],
+      "output": "手指弯曲、伸展与抓握",
+      "connection": "连接动作控制、关节状态与接触反馈。",
+      "characteristic": "驱动件可远离指节布置，走线与张紧影响传力。"
+    },
+    {
+      "id": "hand.linkage",
+      "name": "刚性连杆传动",
+      "entry_id": "hand",
+      "model_location": "手指与连杆",
+      "input": "驱动端的推拉或转动",
+      "process": [
+        "驱动器带动杆件",
+        "铰接约束把运动传到指节",
+        "多个指节按机构关系运动"
+      ],
+      "output": "指节弯曲与包络抓握",
+      "connection": "可连接丝杠电缸、旋转驱动和接触反馈。",
+      "characteristic": "连杆几何形成确定的运动关系，行程和布局影响可达姿态。"
+    },
+    {
+      "id": "hand.geared",
+      "name": "电机经齿轮驱动关节",
+      "entry_id": "hand",
+      "model_location": "手指关节",
+      "input": "电机转动与关节目标",
+      "process": [
+        "电机输出经过齿轮传动",
+        "输出轴带动相邻指节",
+        "反馈用于调整对应关节"
+      ],
+      "output": "受控的关节转动",
+      "connection": "与关节控制、位置反馈和手部动作策略连接。",
+      "characteristic": "减速提高输出转矩，驱动布局同时影响体积、质量和布线。"
+    },
+    {
+      "id": "hand.gripper",
+      "name": "夹持与自适应抓握",
+      "entry_id": "hand",
+      "model_location": "末端夹持面",
+      "input": "物体位置、形状和夹持要求",
+      "process": [
+        "夹指靠近物体",
+        "传动让夹持面闭合或包络",
+        "控制开口和接触力完成抓握"
+      ],
+      "output": "稳定夹持和释放",
+      "connection": "与机械臂、视觉定位和力控配合。",
+      "characteristic": "少量接触面可以高效完成明确任务，夹指几何对适应性很重要。"
+    },
+    {
+      "id": "actuation.rotary",
+      "name": "旋转执行与减速传动",
+      "entry_id": "actuation",
+      "model_location": "关节内部",
+      "input": "电能及转矩、角度要求",
+      "process": [
+        "电机产生转矩",
+        "传动和支承把运动送到输出端",
+        "反馈帮助保持目标运动"
+      ],
+      "output": "关节角度、转速和转矩",
+      "connection": "接收驱动控制，带动腿、臂或手指。",
+      "characteristic": "转矩、速度、精度、重量和散热需要共同设计。"
+    },
+    {
+      "id": "actuation.linear",
+      "name": "直线执行",
+      "entry_id": "actuation",
+      "model_location": "推杆与直线关节",
+      "input": "电机转动或液压输入",
+      "process": [
+        "转换机构产生直线位移",
+        "导向承担相应载荷",
+        "推杆直接或经连杆作用于机构"
+      ],
+      "output": "直线推拉和作用力",
+      "connection": "可以通过连杆连接膝、肘或手指等旋转关节。",
+      "characteristic": "适合以推拉方式布置载荷，行程与安装几何影响运动范围。"
+    },
+    {
+      "id": "perception.environment",
+      "name": "环境与空间感知",
+      "entry_id": "perception",
+      "model_location": "视觉与测距",
+      "input": "场景光学信号或测距回波",
+      "process": [
+        "采集图像或回波",
+        "估计深度、几何或目标位置",
+        "向导航和操作提供环境状态"
+      ],
+      "output": "图像、深度、点云与目标信息",
+      "connection": "给任务理解、动作规划和避障提供输入。",
+      "characteristic": "视野、距离、遮挡和材料表面共同影响可见信息。"
+    },
+    {
+      "id": "perception.contact",
+      "name": "接触与受力感知",
+      "entry_id": "perception",
+      "model_location": "手指、手掌、腕与接触面",
+      "input": "压力、剪切、形变及外力矩",
+      "process": [
+        "接触使传感结构产生响应",
+        "把响应变成触觉或力信号",
+        "控制系统据此调整动作"
+      ],
+      "output": "接触位置、受力与滑动信息",
+      "connection": "与视觉互补，帮助抓握、插接和精细装配。",
+      "characteristic": "在已经接触时补充关键状态，让动作根据实际受力调整。"
+    },
+    {
+      "id": "perception.proprioception",
+      "name": "自身状态反馈",
+      "entry_id": "perception",
+      "model_location": "关节与身体",
+      "input": "关节位置、转速和身体运动",
+      "process": [
+        "编码器或惯性器件采样",
+        "估计关节与身体状态",
+        "与动作目标比较并反馈"
+      ],
+      "output": "角度、速度、姿态等状态",
+      "connection": "闭合控制器与执行器之间的反馈回路。",
+      "characteristic": "测量位置和采样质量影响控制精度，电机侧与输出侧反馈各有用途。"
+    },
+    {
+      "id": "decision.task",
+      "name": "任务理解与规划",
+      "entry_id": "decision",
+      "model_location": "任务理解（概念部分）",
+      "input": "指令、场景和任务进度",
+      "process": [
+        "理解目标与约束",
+        "组织子任务和工具调用",
+        "根据执行结果调整后续步骤"
+      ],
+      "output": "子任务、目标和行动计划",
+      "connection": "向动作策略提出任务，并接收感知和执行反馈。",
+      "characteristic": "处理较长任务的组织问题，动作实现由下游能力承接。"
+    },
+    {
+      "id": "decision.policy",
+      "name": "感知到动作的策略",
+      "entry_id": "decision",
+      "model_location": "动作策略（概念部分）",
+      "input": "观察、任务条件及机器人状态",
+      "process": [
+        "编码当前观察与任务",
+        "根据学习到的经验产生动作",
+        "执行后再次观察并继续生成"
+      ],
+      "output": "末端、关节或其他控制接口的动作要求",
+      "connection": "连接感知与控制；训练数据决定它学过哪些交互。",
+      "characteristic": "直接学习复杂观察到动作的关系，数据和反馈决定任务适应能力。"
+    },
+    {
+      "id": "decision.prediction",
+      "name": "世界建模与结果预测",
+      "entry_id": "decision",
+      "model_location": "世界模型（概念部分）",
+      "input": "场景观察、历史状态及可选的动作条件",
+      "process": [
+        "形成环境或状态表示",
+        "生成空间或预测后续变化",
+        "用结果辅助规划、训练或评估"
+      ],
+      "output": "三维场景、未来观察或状态估计",
+      "connection": "与感知、规划和训练相连；各公司的具体输出在公司卡中区分。",
+      "characteristic": "让系统利用环境表示和未来估计，形成试验与选择动作的依据。"
+    },
+    {
+      "id": "control.generation",
+      "name": "运动规划与动作生成",
+      "entry_id": "control",
+      "model_location": "运动规划（概念部分）",
+      "input": "目标姿态、场景几何和运动约束",
+      "process": [
+        "生成候选轨迹或技能",
+        "检查可达性与碰撞",
+        "给执行系统提供连续运动要求"
+      ],
+      "output": "可执行的轨迹与动作序列",
+      "connection": "把任务和几何信息连接到机械臂或身体控制。",
+      "characteristic": "适合将运动约束显式纳入求解，并与学习策略组合。"
+    },
+    {
+      "id": "control.coordination",
+      "name": "多关节与全身协调",
+      "entry_id": "control",
+      "model_location": "全身运动控制（概念部分）",
+      "input": "末端目标、身体状态和支撑条件",
+      "process": [
+        "协调手臂、躯干与腿",
+        "平衡接触、可达性和姿态要求",
+        "随反馈调整关节命令"
+      ],
+      "output": "一致的多关节运动",
+      "connection": "承接动作目标，调用执行器并使用位置、惯性及力反馈。",
+      "characteristic": "让移动、伸手和接触成为一个连贯动作。"
+    },
+    {
+      "id": "control.execution",
+      "name": "实时控制与驱动",
+      "entry_id": "control",
+      "model_location": "控制器、通信与驱动器",
+      "input": "轨迹要求和传感反馈",
+      "process": [
+        "按周期计算控制量",
+        "传递同步指令和反馈",
+        "驱动器调节电机电流及运动"
+      ],
+      "output": "电机电流、速度和位置控制",
+      "connection": "位于动作规划与物理执行之间。",
+      "characteristic": "实时性、同步和反馈决定动作能否稳定落实。"
+    },
+    {
+      "id": "compute.edge",
+      "name": "机载计算",
+      "entry_id": "compute_power",
+      "model_location": "计算平台",
+      "input": "传感数据、模型和控制程序",
+      "process": [
+        "接收并处理传感信息",
+        "运行推理和相关计算",
+        "向控制系统输出结果"
+      ],
+      "output": "感知、推理和计算服务",
+      "connection": "为感知和决策提供运行基础，并连接实时控制。",
+      "characteristic": "计算能力、功耗、散热和接口共同决定部署方式。"
+    },
+    {
+      "id": "compute.external",
+      "name": "训练与外部计算",
+      "entry_id": "compute_power",
+      "model_location": "外部计算（概念部分）",
+      "input": "训练数据、模型和仿真任务",
+      "process": [
+        "组织数据与计算任务",
+        "完成训练、仿真或服务计算",
+        "把模型或计算结果送回运行系统"
+      ],
+      "output": "模型、仿真结果与外部服务",
+      "connection": "与训练流程和机器人端运行系统相连。",
+      "characteristic": "把大规模计算与机器人本地运行的资源需求分开安排。"
+    },
+    {
+      "id": "power.supply",
+      "name": "供电与能源管理",
+      "entry_id": "compute_power",
+      "model_location": "电池、配电与充电",
+      "input": "储存的电能和用电需求",
+      "process": [
+        "电源提供能量",
+        "配电和管理系统支持不同负载",
+        "通过充电或换电恢复运行能力"
+      ],
+      "output": "供执行器、传感器和计算平台使用的电力",
+      "connection": "支撑整个系统的运动和计算。",
+      "characteristic": "续航、输出能力、重量和补能方式共同影响作业节奏。"
+    },
+    {
+      "id": "learning.data",
+      "name": "经验与数据采集",
+      "entry_id": "learning",
+      "model_location": "学习数据（概念部分）",
+      "input": "人类示范、机器人作业或模拟交互",
+      "process": [
+        "记录观察与动作",
+        "整理时间对齐、任务描述和质量",
+        "形成可用于训练的数据"
+      ],
+      "output": "带任务语义的交互经验",
+      "connection": "把人、机器人和场景中的经验送入模型学习。",
+      "characteristic": "重点在于动作信息、场景多样性和可用质量，而非只堆视频数量。"
+    },
+    {
+      "id": "learning.methods",
+      "name": "机器人技能学习",
+      "entry_id": "learning",
+      "model_location": "学习过程（概念部分）",
+      "input": "示范数据、模型及交互评价",
+      "process": [
+        "从示范或预训练获取能力",
+        "通过任务数据或交互改进",
+        "把训练结果变成可执行策略"
+      ],
+      "output": "可部署的动作或预测模型",
+      "connection": "连接训练数据、计算与机器人端策略。",
+      "characteristic": "通用预训练和针对任务的学习可以前后结合。"
+    },
+    {
+      "id": "learning.validation",
+      "name": "仿真与能力验证",
+      "entry_id": "learning",
+      "model_location": "训练环境（概念部分）",
+      "input": "环境、机器人描述和待测试策略",
+      "process": [
+        "构建可交互场景",
+        "执行多种条件下的任务",
+        "把结果用于评估、补数据和训练"
+      ],
+      "output": "测试结果、合成数据与改进方向",
+      "connection": "连接世界模型、物理仿真、策略训练和真机试验。",
+      "characteristic": "可以重复和扩展试验条件，接触物理与传感特性会影响迁移效果。"
+    },
+    {
+      "id": "learning.deployment",
+      "name": "实际作业与反馈",
+      "entry_id": "learning",
+      "model_location": "应用场景（概念部分）",
+      "input": "作业需求、现场物品与机器人能力",
+      "process": [
+        "选择任务并接入作业流程",
+        "机器人在现场执行",
+        "整理运行结果以改进部署和能力"
+      ],
+      "output": "完成的作业及现场反馈",
+      "connection": "把整机、操作能力和实际客户需求连接起来。",
+      "characteristic": "场景给出真实任务要求，也让技术改进有具体目标。"
+    }
+  ],
+  "company_groups": [
+    {
+      "id": "system",
+      "name": "整机厂商",
+      "company_ids": [
+        "tesla-optimus",
+        "abb-robotics",
+        "midea",
+        "figure-ai",
+        "unitree",
+        "lg-electronics",
+        "kawasaki-robotics",
+        "xpeng-iron",
+        "agibot",
+        "neura-robotics",
+        "rainbow-robotics",
+        "apptronik",
+        "ubtech",
+        "mind-robotics",
+        "siasun",
+        "galbot",
+        "ai2-robotics",
+        "x2-robotics",
+        "galaxea-ai",
+        "agility-robotics",
+        "limx-dynamics",
+        "astribot",
+        "sudo-ai",
+        "tars-robotics",
+        "rhoda-ai",
+        "dexterity",
+        "pudu-robotics",
+        "tianji-robotics",
+        "engineai",
+        "robotera",
+        "spirit-ai",
+        "humanoid",
+        "fourier-intelligence",
+        "boston-dynamics",
+        "agile-robots",
+        "flexiv",
+        "dyna-robotics",
+        "the-bot-company",
+        "universal-robots",
+        "one-x",
+        "enchanted-tools",
+        "genesis-ai",
+        "sunday-robotics",
+        "trossen-robotics",
+        "dexmal",
+        "noetix-robotics",
+        "robbyant",
+        "magiclab",
+        "sanctuary-ai",
+        "nomagic",
+        "mimic-robotics",
+        "giga-ai",
+        "psibot",
+        "unbounded-dynamics",
+        "yaskawa-electric",
+        "inovance",
+        "estun",
+        "delta-electronics"
+      ],
+      "supporting_company_ids": [
+        "sanmina",
+        "sfa",
+        "hitachi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+[
+  {
+    "id": "shadow-robot",
+    "name": "Shadow Robot",
+    "aliases": [],
+    "one": "开发腱绳驱动的多指灵巧手及机器人操作研究系统。",
+    "role": "部件",
+    "pe": "hand",
+    "entries": [
+      "hand",
+      "perception"
+    ],
+    "topics": [
+      "hand.tendon",
+      "perception.contact"
+    ],
+    "route": "腱绳驱动的多指灵巧手",
+    "how": "驱动端收放腱绳，绳索沿手部导向结构把拉力传到指节，关节转动形成抓握和手内操作；位置、力和触觉信息支持控制与学习。",
+    "char": "驱动布局与指节运动通过腱绳相连，多接触点支持复杂物体操作研究。",
+    "locs": [
+      {
+        "entry_id": "hand",
+        "kind": "physical",
+        "name": "手掌、手指或末端工具"
+      },
+      {
+        "entry_id": "perception",
+        "kind": "physical",
+        "name": "相机、测距、触觉与状态传感"
+      }
+    ],
+    "mech": [
+      {
+        "route_id": "hand.tendon",
+        "input": "电机运动与抓握目标",
+        "process": [
+          "驱动端收放腱绳",
+          "导向和力臂把拉力传到关节",
+          "指节运动并调整接触"
+        ],
+        "output": "手指弯曲、伸展与抓握"
+      },
+      {
+        "route_id": "perception.contact",
+        "input": "压力、剪切、形变及外力矩",
+        "process": [
+          "接触使传感结构产生响应",
+          "把响应变成触觉或力信号",
+          "控制系统据此调整动作"
+        ],
+        "output": "接触位置、受力与滑动信息"
+      }
+    ],
+    "conn": [
+      {
+        "route_id": "hand.tendon",
+        "explanation": "连接动作控制、关节状态与接触反馈。"
+      },
+      {
+        "route_id": "perception.contact",
+        "explanation": "与视觉互补，帮助抓握、插接和精细装配。"
+      }
+    ],
+    "profile": {
+      "id": "shadow-robot",
+      "name": "Shadow Robot",
+      "aliases": [],
+      "categories": [
+        "机器人部件",
+        "灵巧手/末端执行器"
+      ],
+      "summary": "以灵巧机器人手改善生活与工作环境",
+      "basic_info": {
+        "founded": "1997",
+        "headquarters": null,
+        "founders": "Richard Greenhill",
+        "team": null,
+        "country_or_region": "英国"
+      },
+      "business": [
+        "开发腱绳驱动的多指灵巧手及机器人操作研究系统。",
+        "腱绳驱动的多指灵巧手",
+        "驱动端收放腱绳，绳索沿手部导向结构把拉力传到指节，关节转动形成抓握和手内操作；位置、力和触觉信息支持控制与学习。",
+        "驱动布局与指节运动通过腱绳相连，多接触点支持复杂物体操作研究。"
+      ],
+      "finance": [],
+      "scale": [],
+      "relationships": [
+        {
+          "company": "谷歌 DeepMind",
+          "type": "合作方",
+          "description": "原站列为合作方，具体项目待核。"
+        },
+        {
+          "company": "OpenAI",
+          "type": "客户",
+          "description": "原站列为客户，具体项目待核。"
+        },
+        {
+          "company": "优傲机器人",
+          "type": "供应商",
+          "description": "原站列为供应商，具体项目待核。"
+        }
+      ],
+      "recent_updates": [
+        {
+          "date": "2026-07-22",
+          "text": "Shadow 扩大灵巧手定价、租赁与组合方案"
+        }
+      ],
+      "one_liner": "研发灵巧机器人手与遥操作系统，服务操作研究和应用。",
+      "profile_as_of": "2026-10-15"
+    },
+    "products": []
+  },
+  {
+    "id": "inspire-robots",
+    "name": "因时机器人",
+    "aliases": [
+      "Inspire Robots"
+    ],
+    "one": "开发微型直线驱动器及连杆式灵巧手。",
+    "role": "部件",
+    "pe": "hand",
+    "entries": [
+      "hand",
+      "actuation"
+    ],
+    "topics": [
+      "hand.linkage",
+      "actuation.linear"
+    ],
+    "route": "微型直线驱动与连杆手指",
+    "how": "微型驱动器产生直线推拉，连杆将位移转换为手指关节转动，并按机构关系带动多个指节；控制器结合运动反馈调整开合和抓握。",
+    "char": "直线执行器与耦合连杆共同组成紧凑手部，运动关系由机构几何确定。",
+    "locs": [
+      {
+        "entry_id": "hand",
+        "kind": "physical",
+        "name": "手掌、手指或末端工具"
+      },
+      {
+        "entry_id": "actuation",
+        "kind": "physical",
+        "name": "关节驱动与传动机构"
+      }
+    ],
+    "mech": [
+      {
+        "route_id": "hand.linkage",
+        "input": "驱动端的推拉或转动",
+        "process": [
+          "驱动器带动杆件",
+          "铰接约束把运动传到指节",
+          "多个指节按机构关系运动"
+        ],
+        "output": "指节弯曲与包络抓握"
+      },
+      {
+        "route_id": "actuation.linear",
+        "input": "电机转动或液压输入",
+        "process": [
+          "转换机构产生直线位移",
+          "导向承担相应载荷",
+          "推杆直接或经连杆作用于机构"
+        ],
+        "output": "直线推拉和作用力"
+      }
+    ],
+    "conn": [
+      {
+        "route_id": "hand.linkage",
+        "explanation": "可连接丝杠电缸、旋转驱动和接触反馈。"
+      },
+      {
+        "route_id": "actuation.linear",
+        "explanation": "可以通过连杆连接膝、肘或手指等旋转关节。"
+      }
+    ],
+    "profile": {
+      "id": "inspire-robots",
+      "name": "因时机器人",
+      "aliases": [
+        "Inspire Robots"
+      ],
+      "categories": [
+        "机器人部件",
+        "灵巧手/末端执行器"
+      ],
+      "summary": "以精密运动控制赋予机器人灵巧操作能力",
+      "basic_info": {
+        "founded": "2016",
+        "headquarters": null,
+        "founders": "蔡颖鹏, 陈希",
+        "team": null,
+        "country_or_region": "中国"
+      },
+      "business": [
+        "灵巧手与微型伺服电缸用于机器人末端运动控制。"
+      ],
+      "finance": [
+        {
+          "label": "C1与C2轮合计融资",
+          "value": "数亿元人民币",
+          "as_of": "2026-02"
+        }
+      ],
+      "scale": [
+        {
+          "label": "2025年灵巧手交付量",
+          "value": "超过10000台",
+          "as_of": "2025"
+        }
+      ],
+      "relationships": [
+        {
+          "company": "宇树科技",
+          "type": "开发接入",
+          "description": "宇树官方仓库给出 G1 配 Inspire DFX 的部署路径。"
+        },
+        {
+          "company": "优必选",
+          "type": "客户",
+          "description": "原站列为客户，具体项目待核。"
+        }
+      ],
+      "recent_updates": [
+        {
+          "date": "2026-10-09",
+          "text": "因时机器人在 IROS 2026 发布 22 自由度全直驱灵巧手 RH5MK1"
+        }
+      ],
+      "one_liner": "提供灵巧手、微型伺服电缸和精密运动控制产品。",
+      "profile_as_of": "2026-10-15"
+    },
+    "products": []
+  }
+]

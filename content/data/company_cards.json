@@ -1,0 +1,2744 @@
+[
+  {
+    "id": "nvidia",
+    "name": "英伟达",
+    "aliases": [],
+    "one_liner": "为机器人研发提供计算芯片、仿真工具和基础模型。",
+    "role": "平台",
+    "primary_entry_id": "compute_power",
+    "entry_ids": [
+      "compute_power",
+      "learning",
+      "decision"
+    ],
+    "topic_ids": [
+      "compute.edge",
+      "compute.external",
+      "learning.validation",
+      "decision.policy"
+    ],
+    "detail_id": "nvidia"
+  },
+  {
+    "id": "google-deepmind",
+    "name": "谷歌 DeepMind",
+    "aliases": [],
+    "one_liner": "Alphabet 的 AI 研究部门，研发可用于机器人推理与控制的模型。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "decision.task"
+    ],
+    "detail_id": "google-deepmind"
+  },
+  {
+    "id": "tesla-optimus",
+    "name": "特斯拉 Optimus",
+    "aliases": [],
+    "one_liner": "特斯拉的人形机器人业务，以自主作业和通用操作为目标。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "body.integration",
+      "decision.policy"
+    ],
+    "detail_id": "tesla-optimus"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "aliases": [],
+    "one_liner": "研发通用人工智能模型，并开展过机器人强化学习与灵巧操作研究。",
+    "role": "研究",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning",
+      "decision"
+    ],
+    "topic_ids": [
+      "learning.methods",
+      "decision.task"
+    ],
+    "detail_id": "openai"
+  },
+  {
+    "id": "catl",
+    "name": "宁德时代",
+    "aliases": [],
+    "one_liner": "电池制造商，为机器人提供制造应用场景，并关联能源技术。",
+    "role": "部件与应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning",
+      "compute_power"
+    ],
+    "topic_ids": [
+      "learning.deployment",
+      "power.supply"
+    ],
+    "detail_id": "catl"
+  },
+  {
+    "id": "qualcomm",
+    "name": "高通",
+    "aliases": [],
+    "one_liner": "计算芯片企业，提供机器人可用的端侧 AI 与通信平台。",
+    "role": "部件",
+    "primary_entry_id": "compute_power",
+    "entry_ids": [
+      "compute_power"
+    ],
+    "topic_ids": [
+      "compute.edge"
+    ],
+    "detail_id": "qualcomm"
+  },
+  {
+    "id": "abb-robotics",
+    "name": "ABB 机器人",
+    "aliases": [],
+    "one_liner": "ABB 的机器人业务，面向工业自动化提供机器人产品和应用方案。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "control.execution"
+    ],
+    "detail_id": "abb-robotics"
+  },
+  {
+    "id": "midea",
+    "name": "美的",
+    "aliases": [],
+    "one_liner": "结合工业自动化与服务机器人业务，开发机器人产品和应用系统。",
+    "role": "整机与应用",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.integration",
+      "decision.policy",
+      "learning.deployment"
+    ],
+    "detail_id": "midea"
+  },
+  {
+    "id": "xiaomi-robotics",
+    "name": "小米",
+    "aliases": [],
+    "one_liner": "小米的机器人研究业务，探索具身模型与实用操作。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data"
+    ],
+    "detail_id": "xiaomi-robotics"
+  },
+  {
+    "id": "figure-ai",
+    "name": "Figure AI",
+    "aliases": [],
+    "one_liner": "开发人形机器人及配套动作模型，面向真实劳动任务。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision",
+      "control"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "decision.policy",
+      "control.coordination"
+    ],
+    "detail_id": "figure-ai"
+  },
+  {
+    "id": "scale-ai",
+    "name": "Scale AI",
+    "aliases": [],
+    "one_liner": "AI 数据服务企业，将训练数据服务延伸至物理 AI 与机器人。",
+    "role": "数据",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.data"
+    ],
+    "detail_id": "scale-ai"
+  },
+  {
+    "id": "unitree",
+    "name": "宇树科技",
+    "aliases": [],
+    "one_liner": "研发四足和人形机器人，面向研发、演示与实际作业场景。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control",
+      "actuation",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "control.coordination",
+      "actuation.rotary",
+      "learning.methods"
+    ],
+    "detail_id": "unitree"
+  },
+  {
+    "id": "lg-electronics",
+    "name": "LG 电子",
+    "aliases": [],
+    "one_liner": "LG 电子的机器人相关业务，探索家务及商业场景。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision",
+      "actuation"
+    ],
+    "topic_ids": [
+      "body.wheeled",
+      "decision.policy",
+      "actuation.rotary"
+    ],
+    "detail_id": "lg-electronics"
+  },
+  {
+    "id": "sanhua",
+    "name": "三花智控",
+    "aliases": [],
+    "one_liner": "热管理与控制部件企业，拓展机器人执行器业务。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "actuation.linear"
+    ],
+    "detail_id": "sanhua"
+  },
+  {
+    "id": "skild-ai",
+    "name": "Skild AI",
+    "aliases": [],
+    "one_liner": "研发跨任务、跨本体的通用机器人大脑。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "control.coordination",
+      "learning.methods"
+    ],
+    "detail_id": "skild-ai"
+  },
+  {
+    "id": "kawasaki-robotics",
+    "name": "川崎机器人",
+    "aliases": [],
+    "one_liner": "川崎重工的工业机器人业务，覆盖制造业自动化场景。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "control.execution"
+    ],
+    "detail_id": "kawasaki-robotics"
+  },
+  {
+    "id": "hugging-face",
+    "name": "Hugging Face",
+    "aliases": [],
+    "one_liner": "开放模型和数据集平台，机器人开发者也通过其工具分享模型与数据。",
+    "role": "平台",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.data",
+      "learning.methods"
+    ],
+    "detail_id": "hugging-face"
+  },
+  {
+    "id": "tuopu",
+    "name": "拓普集团",
+    "aliases": [],
+    "one_liner": "汽车零部件企业，拓展机器人执行器与精密部件。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "actuation.linear"
+    ],
+    "detail_id": "tuopu"
+  },
+  {
+    "id": "world-labs",
+    "name": "World Labs",
+    "aliases": [],
+    "one_liner": "研究空间智能模型，使 AI 能表示、生成并理解三维世界。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "learning.validation"
+    ],
+    "detail_id": "world-labs"
+  },
+  {
+    "id": "horizon-robotics",
+    "name": "地平线",
+    "aliases": [],
+    "one_liner": "计算平台企业，为智能机器提供边缘算力与软件。",
+    "role": "部件",
+    "primary_entry_id": "compute_power",
+    "entry_ids": [
+      "compute_power"
+    ],
+    "topic_ids": [
+      "compute.edge"
+    ],
+    "detail_id": "horizon-robotics"
+  },
+  {
+    "id": "leaderdrive",
+    "name": "绿的谐波",
+    "aliases": [],
+    "one_liner": "精密传动企业，为机器人的关节运动提供减速与传动部件。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation"
+    ],
+    "topic_ids": [
+      "actuation.rotary"
+    ],
+    "detail_id": "leaderdrive"
+  },
+  {
+    "id": "xpeng-iron",
+    "name": "小鹏 IRON",
+    "aliases": [],
+    "one_liner": "小鹏汽车的人形机器人业务，探索机器人在工厂和日常场景中的应用。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision",
+      "compute_power"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "decision.policy",
+      "compute.edge"
+    ],
+    "detail_id": "xpeng-iron"
+  },
+  {
+    "id": "agibot",
+    "name": "智元机器人",
+    "aliases": [],
+    "one_liner": "同时开发机器人本体、具身模型和训练数据体系。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.integration",
+      "decision.policy",
+      "learning.data"
+    ],
+    "detail_id": "agibot"
+  },
+  {
+    "id": "neura-robotics",
+    "name": "NEURA Robotics",
+    "aliases": [],
+    "one_liner": "把多模态感知、智能软件和机器人本体结合，开发认知机器人。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "perception",
+      "decision"
+    ],
+    "topic_ids": [
+      "body.integration",
+      "perception.contact",
+      "decision.policy"
+    ],
+    "detail_id": "neura-robotics"
+  },
+  {
+    "id": "schaeffler",
+    "name": "舍弗勒",
+    "aliases": [],
+    "one_liner": "运动技术企业，将执行器和运动控制能力拓展到机器人。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "actuation.linear"
+    ],
+    "detail_id": "schaeffler"
+  },
+  {
+    "id": "rainbow-robotics",
+    "name": "Rainbow Robotics",
+    "aliases": [],
+    "one_liner": "韩国机器人公司，研发协作机器人与人形机器人。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "body.biped",
+      "control.coordination"
+    ],
+    "detail_id": "rainbow-robotics"
+  },
+  {
+    "id": "general-intuition",
+    "name": "General Intuition",
+    "aliases": [],
+    "one_liner": "利用带动作的视频学习可交互世界和行动能力。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "learning.methods"
+    ],
+    "detail_id": "general-intuition"
+  },
+  {
+    "id": "physical-intelligence",
+    "name": "Physical Intelligence",
+    "aliases": [],
+    "one_liner": "研发从视觉和语言生成动作的通用机器人模型。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.methods"
+    ],
+    "detail_id": "physical-intelligence"
+  },
+  {
+    "id": "apptronik",
+    "name": "Apptronik",
+    "aliases": [],
+    "one_liner": "开发面向搬运等劳动任务的人形机器人。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "body.integration",
+      "control.coordination"
+    ],
+    "detail_id": "apptronik"
+  },
+  {
+    "id": "orbbec",
+    "name": "奥比中光",
+    "aliases": [],
+    "one_liner": "通过多种深度测量技术为机器人提供三维视觉。",
+    "role": "部件",
+    "primary_entry_id": "perception",
+    "entry_ids": [
+      "perception"
+    ],
+    "topic_ids": [
+      "perception.environment"
+    ],
+    "detail_id": "orbbec"
+  },
+  {
+    "id": "ubtech",
+    "name": "优必选",
+    "aliases": [],
+    "one_liner": "研发教育、商用与人形机器人，探索工厂等作业场景。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "body.integration",
+      "learning.deployment"
+    ],
+    "detail_id": "ubtech"
+  },
+  {
+    "id": "harmonic-drive-systems",
+    "name": "哈默纳科",
+    "aliases": [],
+    "one_liner": "精密减速器企业，为机器人关节提供传动方案。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation"
+    ],
+    "topic_ids": [
+      "actuation.rotary"
+    ],
+    "detail_id": "harmonic-drive-systems"
+  },
+  {
+    "id": "nabtesco",
+    "name": "纳博特斯克",
+    "aliases": [],
+    "one_liner": "精密减速器与运动控制企业，服务工业机器人关节。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation"
+    ],
+    "topic_ids": [
+      "actuation.rotary"
+    ],
+    "detail_id": "nabtesco"
+  },
+  {
+    "id": "mind-robotics",
+    "name": "Mind Robotics",
+    "aliases": [],
+    "one_liner": "从制造现场经验中学习操作，开发工业机器人智能与硬件。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data",
+      "learning.deployment"
+    ],
+    "detail_id": "mind-robotics"
+  },
+  {
+    "id": "sharpa",
+    "name": "Sharpa",
+    "aliases": [],
+    "one_liner": "开发多关节灵巧手和配套触觉、控制能力。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "perception",
+      "control"
+    ],
+    "topic_ids": [
+      "perception.contact",
+      "control.coordination"
+    ],
+    "detail_id": "sharpa"
+  },
+  {
+    "id": "ouster",
+    "name": "Ouster",
+    "aliases": [],
+    "one_liner": "以数字激光雷达为机器人提供三维环境测距。",
+    "role": "部件",
+    "primary_entry_id": "perception",
+    "entry_ids": [
+      "perception"
+    ],
+    "topic_ids": [
+      "perception.environment"
+    ],
+    "detail_id": "ouster"
+  },
+  {
+    "id": "siasun",
+    "name": "新松机器人",
+    "aliases": [
+      "S 新松机器人"
+    ],
+    "one_liner": "中国工业机器人与自动化企业，覆盖多类工厂应用。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "body.integration",
+      "control.execution"
+    ],
+    "detail_id": "siasun"
+  },
+  {
+    "id": "generalist-ai",
+    "name": "Generalist AI",
+    "aliases": [],
+    "one_liner": "用人类交互经验预训练模型，再适配机器人操作。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data"
+    ],
+    "detail_id": "generalist-ai"
+  },
+  {
+    "id": "linkerhand",
+    "name": "灵心巧手",
+    "aliases": [
+      "LinkerHand"
+    ],
+    "one_liner": "开发采用连杆或腱绳等传动方案的灵巧手及控制系统。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "control"
+    ],
+    "topic_ids": [
+      "hand.linkage",
+      "hand.tendon",
+      "control.execution"
+    ],
+    "detail_id": "linkerhand"
+  },
+  {
+    "id": "galbot",
+    "name": "银河通用",
+    "aliases": [],
+    "one_liner": "结合模拟训练、操作模型和移动本体，开发通用作业机器人。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.wheeled",
+      "decision.policy",
+      "learning.validation"
+    ],
+    "detail_id": "galbot"
+  },
+  {
+    "id": "ai2-robotics",
+    "name": "智平方",
+    "aliases": [],
+    "one_liner": "以具身模型连接任务推理、移动和全身操作。",
+    "role": "整机与软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "control",
+      "body"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "decision.task",
+      "control.coordination",
+      "body.wheeled"
+    ],
+    "detail_id": "ai2-robotics"
+  },
+  {
+    "id": "x2-robotics",
+    "name": "自变量机器人",
+    "aliases": [
+      "XS 自变量机器人"
+    ],
+    "one_liner": "联合开发具身模型、交互采集设备和机器人本体。",
+    "role": "整机与软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "decision.prediction",
+      "learning.data"
+    ],
+    "detail_id": "x2-robotics"
+  },
+  {
+    "id": "galaxea-ai",
+    "name": "星海图",
+    "aliases": [],
+    "one_liner": "开发轮式双臂机器人及遥操作、数据采集与学习能力。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.wheeled",
+      "control.coordination",
+      "learning.data"
+    ],
+    "detail_id": "galaxea-ai"
+  },
+  {
+    "id": "agility-robotics",
+    "name": "Agility Robotics",
+    "aliases": [],
+    "one_liner": "以双足机器人承接仓储中的容器搬运等任务。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "learning.deployment"
+    ],
+    "detail_id": "agility-robotics"
+  },
+  {
+    "id": "limx-dynamics",
+    "name": "逐际动力",
+    "aliases": [],
+    "one_liner": "开发双足、轮足等机器人平台及运动控制能力。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "body.wheel_leg",
+      "control.coordination"
+    ],
+    "detail_id": "limx-dynamics"
+  },
+  {
+    "id": "astribot",
+    "name": "星尘智能",
+    "aliases": [],
+    "one_liner": "开发面向学习的双臂移动机器人，完成连续物品操作。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.wheeled",
+      "control.coordination",
+      "learning.data"
+    ],
+    "detail_id": "astribot"
+  },
+  {
+    "id": "hesai",
+    "name": "禾赛科技",
+    "aliases": [],
+    "one_liner": "为机器人提供激光测距和三维环境感知产品。",
+    "role": "部件",
+    "primary_entry_id": "perception",
+    "entry_ids": [
+      "perception"
+    ],
+    "topic_ids": [
+      "perception.environment"
+    ],
+    "detail_id": "hesai"
+  },
+  {
+    "id": "fieldai",
+    "name": "FieldAI",
+    "aliases": [],
+    "one_liner": "开发适用于非结构化现场、可连接不同身体的自主移动智能。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "control"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "decision.prediction",
+      "control.coordination"
+    ],
+    "detail_id": "fieldai"
+  },
+  {
+    "id": "lightwheel",
+    "name": "光轮智能",
+    "aliases": [],
+    "one_liner": "为机器人学习提供模拟资产、人类交互数据和评估平台。",
+    "role": "数据与平台",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.validation",
+      "learning.data"
+    ],
+    "detail_id": "lightwheel"
+  },
+  {
+    "id": "sudo-ai",
+    "name": "苏度科技",
+    "aliases": [],
+    "one_liner": "利用模拟训练与实时观察开发机器人抓取和操作能力。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.validation"
+    ],
+    "detail_id": "sudo-ai"
+  },
+  {
+    "id": "tars-robotics",
+    "name": "它石智航",
+    "aliases": [
+      "TARS 它石智航"
+    ],
+    "one_liner": "利用人类交互数据研发具身操作模型和机器人系统。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data"
+    ],
+    "detail_id": "tars-robotics"
+  },
+  {
+    "id": "rhoda-ai",
+    "name": "Rhoda AI",
+    "aliases": [],
+    "one_liner": "结合视频学习、动作训练和任务记忆，开发工业机器人。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.methods"
+    ],
+    "detail_id": "rhoda-ai"
+  },
+  {
+    "id": "dexterity",
+    "name": "Dexterity",
+    "aliases": [],
+    "one_liner": "用机器人智能处理物流抓取、搬运和空间装载。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "control.generation",
+      "learning.deployment"
+    ],
+    "detail_id": "dexterity"
+  },
+  {
+    "id": "pudu-robotics",
+    "name": "普渡机器人",
+    "aliases": [],
+    "one_liner": "围绕配送、清洁和操作任务开发服务机器人。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.wheeled",
+      "body.integration",
+      "learning.deployment"
+    ],
+    "detail_id": "pudu-robotics"
+  },
+  {
+    "id": "paxini",
+    "name": "帕西尼",
+    "aliases": [],
+    "one_liner": "研发多维触觉传感与灵巧手，将接触信息用于机器人操作。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "perception"
+    ],
+    "topic_ids": [
+      "hand.linkage",
+      "perception.contact"
+    ],
+    "detail_id": "paxini"
+  },
+  {
+    "id": "tianji-robotics",
+    "name": "天机智能",
+    "aliases": [
+      "T 天机智能"
+    ],
+    "one_liner": "开发全关节力感知机械臂、工业机器人和工艺应用系统。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "perception",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "perception.contact",
+      "control.execution"
+    ],
+    "detail_id": "tianji-robotics"
+  },
+  {
+    "id": "engineai",
+    "name": "众擎机器人",
+    "aliases": [],
+    "one_liner": "开发人形机器人本体及动态全身运动能力。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "control.coordination",
+      "learning.methods"
+    ],
+    "detail_id": "engineai"
+  },
+  {
+    "id": "robotera",
+    "name": "星动纪元",
+    "aliases": [],
+    "one_liner": "联合开发人形本体、灵巧操作硬件和具身智能。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "body.integration",
+      "decision.policy"
+    ],
+    "detail_id": "robotera"
+  },
+  {
+    "id": "spirit-ai",
+    "name": "千寻智能",
+    "aliases": [],
+    "one_liner": "利用多来源交互经验训练操作模型，并开发配套机器人。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data",
+      "learning.methods"
+    ],
+    "detail_id": "spirit-ai"
+  },
+  {
+    "id": "humanoid",
+    "name": "Humanoid",
+    "aliases": [],
+    "one_liner": "开发轮式及双足人形平台，面向工业作业和机器人协同。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body"
+    ],
+    "topic_ids": [
+      "body.integration",
+      "body.wheeled",
+      "body.biped"
+    ],
+    "detail_id": "humanoid"
+  },
+  {
+    "id": "fourier-intelligence",
+    "name": "傅利叶",
+    "aliases": [],
+    "one_liner": "从机器人关节与运动技术延伸到全身人形平台。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "actuation",
+      "control",
+      "perception"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "actuation.rotary",
+      "control.coordination",
+      "perception.contact"
+    ],
+    "detail_id": "fourier-intelligence"
+  },
+  {
+    "id": "boston-dynamics",
+    "name": "波士顿动力",
+    "aliases": [
+      "BD 波士顿动力"
+    ],
+    "one_liner": "把动态移动、全身控制和物体操作结合到机器人系统中。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control",
+      "decision"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "control.coordination",
+      "decision.policy"
+    ],
+    "detail_id": "boston-dynamics"
+  },
+  {
+    "id": "agile-robots",
+    "name": "思灵机器人",
+    "aliases": [],
+    "one_liner": "结合视觉、力觉和机械臂，开发智能工业操作系统。",
+    "role": "整机与软件",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "perception",
+      "decision"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "perception.contact",
+      "decision.policy"
+    ],
+    "detail_id": "agile-robots"
+  },
+  {
+    "id": "flexiv",
+    "name": "非夕科技",
+    "aliases": [],
+    "one_liner": "以力控机械臂和自适应控制处理接触密集的工业任务。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "perception",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "perception.contact",
+      "control.execution"
+    ],
+    "detail_id": "flexiv"
+  },
+  {
+    "id": "robosense",
+    "name": "速腾聚创",
+    "aliases": [],
+    "one_liner": "以激光雷达和计算能力为机器人提供空间感知。",
+    "role": "部件",
+    "primary_entry_id": "perception",
+    "entry_ids": [
+      "perception"
+    ],
+    "topic_ids": [
+      "perception.environment"
+    ],
+    "detail_id": "robosense"
+  },
+  {
+    "id": "dyna-robotics",
+    "name": "达纳灵动",
+    "aliases": [],
+    "one_liner": "通过真实客户任务训练和改进机器人操作技能。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.deployment",
+      "learning.methods"
+    ],
+    "detail_id": "dyna-robotics"
+  },
+  {
+    "id": "the-bot-company",
+    "name": "The Bot Company",
+    "aliases": [],
+    "one_liner": "研发承担家庭日常劳动的机器人。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.integration",
+      "learning.deployment"
+    ],
+    "detail_id": "the-bot-company"
+  },
+  {
+    "id": "realsense",
+    "name": "RealSense",
+    "aliases": [],
+    "one_liner": "通过深度相机与视觉软件提供机器人的空间感知输入。",
+    "role": "部件",
+    "primary_entry_id": "perception",
+    "entry_ids": [
+      "perception"
+    ],
+    "topic_ids": [
+      "perception.environment"
+    ],
+    "detail_id": "realsense"
+  },
+  {
+    "id": "universal-robots",
+    "name": "优傲机器人",
+    "aliases": [],
+    "one_liner": "让各种规模的企业都能使用安全、灵活的机器人自动化。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "control.execution"
+    ],
+    "detail_id": "universal-robots"
+  },
+  {
+    "id": "ati-industrial-automation",
+    "name": "ATI",
+    "aliases": [],
+    "one_liner": "提供腕部力传感、工具快换等机器人末端部件。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "perception"
+    ],
+    "topic_ids": [
+      "perception.contact"
+    ],
+    "detail_id": "ati-industrial-automation"
+  },
+  {
+    "id": "one-x",
+    "name": "1X",
+    "aliases": [],
+    "one_liner": "联合开发家庭机器人、操作智能和世界模型。",
+    "role": "整机与软件",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "decision"
+    ],
+    "topic_ids": [
+      "body.integration",
+      "decision.policy",
+      "decision.prediction"
+    ],
+    "detail_id": "one-x"
+  },
+  {
+    "id": "build-ai",
+    "name": "Build AI",
+    "aliases": [],
+    "one_liner": "采集并整理第一人称劳动数据，供物理智能模型训练使用。",
+    "role": "数据",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.data"
+    ],
+    "detail_id": "build-ai"
+  },
+  {
+    "id": "enchanted-tools",
+    "name": "Enchanted Tools",
+    "aliases": [],
+    "one_liner": "开发结合室内移动、取放和服务流程的机器人。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.wheeled",
+      "body.integration",
+      "learning.deployment"
+    ],
+    "detail_id": "enchanted-tools"
+  },
+  {
+    "id": "gelsight",
+    "name": "GelSight",
+    "aliases": [],
+    "one_liner": "把接触表面的形变变成图像，为机器人提供细致触觉。",
+    "role": "部件",
+    "primary_entry_id": "perception",
+    "entry_ids": [
+      "perception"
+    ],
+    "topic_ids": [
+      "perception.contact"
+    ],
+    "detail_id": "gelsight"
+  },
+  {
+    "id": "genesis-ai",
+    "name": "Genesis AI",
+    "aliases": [],
+    "one_liner": "联合开发动作模型、灵巧硬件、交互数据和仿真系统。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data",
+      "learning.validation"
+    ],
+    "detail_id": "genesis-ai"
+  },
+  {
+    "id": "gxo",
+    "name": "GXO",
+    "aliases": [],
+    "one_liner": "物流运营商，将机器人接入仓库搬运等实际流程。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "gxo"
+  },
+  {
+    "id": "kinetic-blocks",
+    "name": "Kinetic Blocks",
+    "aliases": [],
+    "one_liner": "组织和连接机器人训练数据，帮助团队选择所需经验。",
+    "role": "数据",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.data"
+    ],
+    "detail_id": "kinetic-blocks"
+  },
+  {
+    "id": "maxon",
+    "name": "maxon",
+    "aliases": [],
+    "one_liner": "提供电机、减速器、编码器和驱动组成的精密运动系统。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation",
+      "control"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "control.execution"
+    ],
+    "detail_id": "maxon"
+  },
+  {
+    "id": "mercado-libre",
+    "name": "Mercado Libre",
+    "aliases": [],
+    "one_liner": "电商与物流运营商，为仓储自动化提供任务和应用环境。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "mercado-libre"
+  },
+  {
+    "id": "monster-laundry",
+    "name": "Monster Laundry",
+    "aliases": [
+      "ML Monster Laundry"
+    ],
+    "one_liner": "商业洗衣服务商，为机器人提供织物整理与折叠场景。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "monster-laundry"
+  },
+  {
+    "id": "onrobot",
+    "name": "OnRobot",
+    "aliases": [],
+    "one_liner": "提供电动夹持、吸附及其他机器人末端工具。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "perception"
+    ],
+    "topic_ids": [
+      "hand.gripper",
+      "perception.contact"
+    ],
+    "detail_id": "onrobot"
+  },
+  {
+    "id": "psyonic",
+    "name": "PSYONIC",
+    "aliases": [],
+    "one_liner": "开发具有主动运动、柔顺结构和触觉反馈的仿生手。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "control",
+      "perception"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "perception.contact"
+    ],
+    "detail_id": "psyonic"
+  },
+  {
+    "id": "rivian",
+    "name": "Rivian",
+    "aliases": [],
+    "one_liner": "汽车制造商，为关联机器人研发提供生产任务与操作经验。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.data",
+      "learning.deployment"
+    ],
+    "detail_id": "rivian"
+  },
+  {
+    "id": "robotiq",
+    "name": "Robotiq",
+    "aliases": [],
+    "one_liner": "提供自适应夹爪及面向常见工业任务的机器人应用工具。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand"
+    ],
+    "topic_ids": [
+      "hand.gripper",
+      "hand.linkage"
+    ],
+    "detail_id": "robotiq"
+  },
+  {
+    "id": "sanmina",
+    "name": "Sanmina",
+    "aliases": [],
+    "one_liner": "提供复杂电子与机电产品的制造、装配和系统测试服务。",
+    "role": "制造",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body"
+    ],
+    "topic_ids": [
+      "body.integration"
+    ],
+    "detail_id": "sanmina"
+  },
+  {
+    "id": "sfa",
+    "name": "SFA",
+    "aliases": [
+      "SFA SFA"
+    ],
+    "one_liner": "将自动化设备、机器人和控制系统集成为制造工作单元。",
+    "role": "集成",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control",
+      "perception",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.integration",
+      "control.generation",
+      "perception.environment",
+      "learning.deployment"
+    ],
+    "detail_id": "sfa"
+  },
+  {
+    "id": "shadow-robot",
+    "name": "Shadow Robot",
+    "aliases": [],
+    "one_liner": "开发腱绳驱动的多指灵巧手及机器人操作研究系统。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "perception"
+    ],
+    "topic_ids": [
+      "hand.tendon",
+      "perception.contact"
+    ],
+    "detail_id": "shadow-robot"
+  },
+  {
+    "id": "standard-intelligence",
+    "name": "Standard Intelligence",
+    "aliases": [],
+    "one_liner": "研究从视频学习行动的方法，公开实例包括计算机交互。",
+    "role": "软件",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning",
+      "decision"
+    ],
+    "topic_ids": [
+      "learning.methods",
+      "decision.policy"
+    ],
+    "detail_id": "standard-intelligence"
+  },
+  {
+    "id": "sunday-robotics",
+    "name": "Sunday",
+    "aliases": [],
+    "one_liner": "结合人类交互数据与移动本体，开发家庭作业机器人。",
+    "role": "整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning",
+      "body"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data",
+      "body.wheeled"
+    ],
+    "detail_id": "sunday-robotics"
+  },
+  {
+    "id": "trossen-robotics",
+    "name": "Trossen Robotics",
+    "aliases": [],
+    "one_liner": "提供机械臂、遥操作和机器人学习所需的研究平台。",
+    "role": "整机与平台",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "learning"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "learning.data",
+      "learning.methods"
+    ],
+    "detail_id": "trossen-robotics"
+  },
+  {
+    "id": "toyota",
+    "name": "丰田",
+    "aliases": [],
+    "one_liner": "通过研究机构开发机器人学习能力，并拥有制造应用场景。",
+    "role": "研究与应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning",
+      "decision"
+    ],
+    "topic_ids": [
+      "learning.methods",
+      "decision.policy",
+      "learning.deployment"
+    ],
+    "detail_id": "toyota"
+  },
+  {
+    "id": "dexmal",
+    "name": "原力灵机",
+    "aliases": [],
+    "one_liner": "开发跨本体具身模型及覆盖采集、训练和部署的工具。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data",
+      "learning.methods"
+    ],
+    "detail_id": "dexmal"
+  },
+  {
+    "id": "coco-healthcare",
+    "name": "可靠股份",
+    "aliases": [
+      "CH 可靠股份"
+    ],
+    "one_liner": "护理用品与服务企业，参与护理机器人联合开发及场景建设。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "coco-healthcare"
+  },
+  {
+    "id": "inspire-robots",
+    "name": "因时机器人",
+    "aliases": [
+      "Inspire Robots"
+    ],
+    "one_liner": "开发微型直线驱动器及连杆式灵巧手。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "actuation"
+    ],
+    "topic_ids": [
+      "hand.linkage",
+      "actuation.linear"
+    ],
+    "detail_id": "inspire-robots"
+  },
+  {
+    "id": "ace-robotics",
+    "name": "大晓机器人",
+    "aliases": [],
+    "one_liner": "研发结合环境理解、生成和预测的具身世界模型。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "decision.policy"
+    ],
+    "detail_id": "ace-robotics"
+  },
+  {
+    "id": "mercedes-benz",
+    "name": "奔驰",
+    "aliases": [],
+    "one_liner": "汽车制造商，在工厂流程中探索人形机器人作业。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "mercedes-benz"
+  },
+  {
+    "id": "bmw",
+    "name": "宝马",
+    "aliases": [],
+    "one_liner": "汽车制造企业，试验机器人在工厂物料搬运等环节的应用。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "bmw"
+  },
+  {
+    "id": "foxconn",
+    "name": "富士康",
+    "aliases": [],
+    "one_liner": "电子制造企业，为机器人提供生产任务、操作经验和制造能力。",
+    "role": "应用与制造",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment",
+      "learning.data"
+    ],
+    "detail_id": "foxconn"
+  },
+  {
+    "id": "hitachi",
+    "name": "日立",
+    "aliases": [],
+    "one_liner": "将工业数字系统、现场工程与机器人智能结合。",
+    "role": "集成与应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning",
+      "body"
+    ],
+    "topic_ids": [
+      "learning.deployment",
+      "body.integration"
+    ],
+    "detail_id": "hitachi"
+  },
+  {
+    "id": "noetix-robotics",
+    "name": "松延动力",
+    "aliases": [
+      "N 松延动力"
+    ],
+    "one_liner": "开发人形机器人硬件与全身运动能力。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "body.wheeled",
+      "control.coordination"
+    ],
+    "detail_id": "noetix-robotics"
+  },
+  {
+    "id": "byd",
+    "name": "比亚迪",
+    "aliases": [],
+    "one_liner": "汽车和电池制造商，为机器人关联制造作业需求与应用环境。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "byd"
+  },
+  {
+    "id": "archon-robotics",
+    "name": "源策未来",
+    "aliases": [],
+    "one_liner": "用多来源经验训练协调移动、平衡和操作的全身智能。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "control.coordination",
+      "learning.methods"
+    ],
+    "detail_id": "archon-robotics"
+  },
+  {
+    "id": "hyundai",
+    "name": "现代汽车",
+    "aliases": [],
+    "one_liner": "汽车制造集团，通过波士顿动力推进机器人研发与工厂应用。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment",
+      "learning.data"
+    ],
+    "detail_id": "hyundai"
+  },
+  {
+    "id": "noematrix",
+    "name": "穹彻智能",
+    "aliases": [],
+    "one_liner": "研发将世界预测与动作生成相结合的具身模型和数据系统。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "decision.policy",
+      "learning.data"
+    ],
+    "detail_id": "noematrix"
+  },
+  {
+    "id": "fedex",
+    "name": "联邦快递",
+    "aliases": [],
+    "one_liner": "快递物流企业，为包裹操作与机器人装载提供真实场景。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "fedex"
+  },
+  {
+    "id": "wuji-robotics",
+    "name": "舞肌科技",
+    "aliases": [],
+    "one_liner": "开发独立主动关节灵巧手及配套控制、反馈与开发接口。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "actuation",
+      "control",
+      "perception"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "control.execution",
+      "perception.proprioception"
+    ],
+    "detail_id": "wuji-robotics"
+  },
+  {
+    "id": "robbyant",
+    "name": "蚂蚁灵波",
+    "aliases": [],
+    "one_liner": "开发视频动作、世界建模、空间重建和机器人系统。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "perception"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "decision.prediction",
+      "perception.environment"
+    ],
+    "detail_id": "robbyant"
+  },
+  {
+    "id": "schunk",
+    "name": "雄克",
+    "aliases": [],
+    "one_liner": "提供气动、电动夹持及其他工业机器人末端方案。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "control"
+    ],
+    "topic_ids": [
+      "hand.gripper",
+      "control.execution"
+    ],
+    "detail_id": "schunk"
+  },
+  {
+    "id": "magiclab",
+    "name": "魔法原子",
+    "aliases": [],
+    "one_liner": "开发人形机器人本体、运动控制与作业能力。",
+    "role": "整机",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.biped",
+      "body.integration",
+      "control.coordination"
+    ],
+    "detail_id": "magiclab"
+  },
+  {
+    "id": "din-tai-fung",
+    "name": "鼎泰丰",
+    "aliases": [
+      "DT 鼎泰丰"
+    ],
+    "one_liner": "餐饮企业，为机器人餐巾折叠提供实际作业场景。",
+    "role": "应用",
+    "primary_entry_id": "learning",
+    "entry_ids": [
+      "learning"
+    ],
+    "topic_ids": [
+      "learning.deployment"
+    ],
+    "detail_id": "din-tai-fung"
+  },
+  {
+    "id": "rlwrld",
+    "name": "RLWRLD",
+    "aliases": [
+      "Real World"
+    ],
+    "one_liner": "以工人实际操作数据训练机器人基础模型，重点攻克灵巧操作。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data"
+    ],
+    "detail_id": "rlwrld"
+  },
+  {
+    "id": "sanctuary-ai",
+    "name": "Sanctuary AI",
+    "aliases": [],
+    "one_liner": "用 Carbon 控制平台驱动 Phoenix 人形机器人执行多种工作任务。",
+    "role": "整机与软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "body"
+    ],
+    "topic_ids": [
+      "decision.task",
+      "decision.policy",
+      "body.integration"
+    ],
+    "detail_id": "sanctuary-ai"
+  },
+  {
+    "id": "covariant",
+    "name": "Covariant",
+    "aliases": [],
+    "one_liner": "为仓储抓取、拆垛等任务开发可迁移的机器人基础模型。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.deployment"
+    ],
+    "detail_id": "covariant"
+  },
+  {
+    "id": "intrinsic",
+    "name": "Intrinsic",
+    "aliases": [
+      "Intrinsic Innovation",
+      "Flowstate"
+    ],
+    "one_liner": "提供跨机器人本体的工业自动化软件平台，让开发者组合感知、运动规划和控制能力。",
+    "role": "平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "learning",
+      "body"
+    ],
+    "topic_ids": [
+      "control.generation",
+      "learning.validation",
+      "body.fixed"
+    ],
+    "detail_id": "intrinsic"
+  },
+  {
+    "id": "sereact",
+    "name": "Sereact",
+    "aliases": [],
+    "one_liner": "向现有机器人提供通用操作模型 Cortex，先在仓储分拣形成真实数据循环。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "decision.prediction",
+      "learning.deployment"
+    ],
+    "detail_id": "sereact"
+  },
+  {
+    "id": "nomagic",
+    "name": "Nomagic",
+    "aliases": [],
+    "one_liner": "把视觉语言动作模型用于仓储抓取、分拣和异常恢复。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.deployment"
+    ],
+    "detail_id": "nomagic"
+  },
+  {
+    "id": "mujin",
+    "name": "Mujin",
+    "aliases": [],
+    "one_liner": "用 MujinOS 把感知、运动规划和仓储执行接在同一工业机器人平台上。",
+    "role": "平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "control.generation",
+      "learning.validation",
+      "learning.deployment"
+    ],
+    "detail_id": "mujin"
+  },
+  {
+    "id": "realtime-robotics",
+    "name": "Realtime Robotics",
+    "aliases": [],
+    "one_liner": "为工业机器人实时生成避障路径并优化多机器人作业。",
+    "role": "软件",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.generation",
+      "control.coordination"
+    ],
+    "detail_id": "realtime-robotics"
+  },
+  {
+    "id": "micropsi-industries",
+    "name": "Micropsi Industries",
+    "aliases": [],
+    "one_liner": "让工人示教工业机械臂，MIRAI 据视觉反馈实时调整动作。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "perception"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "perception.environment"
+    ],
+    "detail_id": "micropsi-industries"
+  },
+  {
+    "id": "inbolt",
+    "name": "Inbolt",
+    "aliases": [],
+    "one_liner": "用3D视觉和实时控制软件让工业机器人跟随变化中的工件与产线。",
+    "role": "软件",
+    "primary_entry_id": "perception",
+    "entry_ids": [
+      "perception",
+      "control"
+    ],
+    "topic_ids": [
+      "perception.environment",
+      "control.execution"
+    ],
+    "detail_id": "inbolt"
+  },
+  {
+    "id": "wandelbots",
+    "name": "Wandelbots",
+    "aliases": [
+      "Wandelbots NOVA"
+    ],
+    "one_liner": "用 NOVA 统一不同厂牌工业机器人的编程、仿真和现场执行。",
+    "role": "平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "control.generation",
+      "control.execution",
+      "learning.validation"
+    ],
+    "detail_id": "wandelbots"
+  },
+  {
+    "id": "mimic-robotics",
+    "name": "mimic robotics",
+    "aliases": [
+      "mimic"
+    ],
+    "one_liner": "以视频动作模型训练工业机器人手部操作，同时开发适配的灵巧机器人。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.methods"
+    ],
+    "detail_id": "mimic-robotics"
+  },
+  {
+    "id": "wayve",
+    "name": "Wayve",
+    "aliases": [],
+    "one_liner": "用世界模型模拟并评估驾驶场景，核心业务是面向车企的自动驾驶软件。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "learning.validation"
+    ],
+    "detail_id": "wayve"
+  },
+  {
+    "id": "waabi",
+    "name": "Waabi",
+    "aliases": [],
+    "one_liner": "把端到端驾驶模型与神经仿真器结合，先在自动驾驶卡车落地。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "learning.validation",
+      "decision.policy"
+    ],
+    "detail_id": "waabi"
+  },
+  {
+    "id": "decart",
+    "name": "Decart",
+    "aliases": [],
+    "one_liner": "开发低时延交互世界模型，Oasis面向物理AI模拟方向。",
+    "role": "软件",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "compute_power"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "compute.external"
+    ],
+    "detail_id": "decart"
+  },
+  {
+    "id": "giga-ai",
+    "name": "极佳视界",
+    "aliases": [
+      "极佳科技",
+      "Giga AI"
+    ],
+    "one_liner": "同时开发机器人世界模型、具身大脑和通用本体。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "body"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "decision.policy",
+      "body.integration"
+    ],
+    "detail_id": "giga-ai"
+  },
+  {
+    "id": "psibot",
+    "name": "灵初智能",
+    "aliases": [
+      "PsiBot"
+    ],
+    "one_liner": "以端到端操作模型和真机数据采集系统攻克灵巧操作。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.policy",
+      "learning.data"
+    ],
+    "detail_id": "psibot"
+  },
+  {
+    "id": "unbounded-dynamics",
+    "name": "无界动力",
+    "aliases": [
+      "Unbounded Dynamics"
+    ],
+    "one_liner": "以原生世界模型和强化学习研发可跨场景使用的机器人智能。",
+    "role": "软件与整机",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "learning"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "decision.policy",
+      "learning.methods"
+    ],
+    "detail_id": "unbounded-dynamics"
+  },
+  {
+    "id": "xyz-eai",
+    "name": "星源智",
+    "aliases": [
+      "XYZ EAI"
+    ],
+    "one_liner": "把具身世界模型用于机器人的环境理解、行动规划和端侧执行。",
+    "role": "软件与平台",
+    "primary_entry_id": "decision",
+    "entry_ids": [
+      "decision",
+      "compute_power"
+    ],
+    "topic_ids": [
+      "decision.prediction",
+      "decision.policy",
+      "compute.edge"
+    ],
+    "detail_id": "xyz-eai"
+  },
+  {
+    "id": "amazon-robotics",
+    "name": "Amazon Robotics",
+    "aliases": [
+      "亚马逊机器人"
+    ],
+    "one_liner": "在亚马逊仓储网络中用DeepFleet模型协调机器人车队移动。",
+    "role": "应用与软件",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "control.generation",
+      "learning.deployment"
+    ],
+    "detail_id": "amazon-robotics"
+  },
+  {
+    "id": "beckhoff",
+    "name": "倍福 Beckhoff",
+    "aliases": [
+      "Beckhoff Automation"
+    ],
+    "one_liner": "以 TwinCAT、EtherCAT 和 PC 控制平台提供机器人运动控制底座。",
+    "role": "控制平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "control.coordination"
+    ],
+    "detail_id": "beckhoff"
+  },
+  {
+    "id": "bosch-rexroth",
+    "name": "博世力士乐",
+    "aliases": [
+      "Bosch Rexroth",
+      "ctrlX AUTOMATION"
+    ],
+    "one_liner": "以 ctrlX AUTOMATION 把控制器、驱动器和机器人运动软件组合为开放自动化平台。",
+    "role": "控制平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "control.coordination"
+    ],
+    "detail_id": "bosch-rexroth"
+  },
+  {
+    "id": "br-industrial-automation",
+    "name": "B&R 工业自动化",
+    "aliases": [
+      "B&R",
+      "Bernecker + Rainer"
+    ],
+    "one_liner": "ABB 旗下机器自动化品牌，将机器人运动与 PLC、ACOPOS 伺服集成。",
+    "role": "控制平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "control.coordination"
+    ],
+    "detail_id": "br-industrial-automation"
+  },
+  {
+    "id": "siemens",
+    "name": "西门子 Siemens",
+    "aliases": [
+      "Siemens Digital Industries"
+    ],
+    "one_liner": "以 SIMATIC/TIA Portal 统一集成不同厂商机器人与产线控制。",
+    "role": "控制平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "learning"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "control.generation",
+      "learning.validation"
+    ],
+    "detail_id": "siemens"
+  },
+  {
+    "id": "kollmorgen",
+    "name": "科尔摩根 Kollmorgen",
+    "aliases": [
+      "Kollmorgen",
+      "NDC Solutions"
+    ],
+    "one_liner": "提供伺服电机、驱动器以及 AGV/AMR 控制与导航平台。",
+    "role": "部件与平台",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation",
+      "control"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "control.execution"
+    ],
+    "detail_id": "kollmorgen"
+  },
+  {
+    "id": "elmo-motion-control",
+    "name": "Elmo Motion Control",
+    "aliases": [
+      "Elmo",
+      "埃莫运动控制"
+    ],
+    "one_liner": "以紧凑伺服驱动和多轴控制器服务机器人及高动态设备。",
+    "role": "部件",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "control.coordination"
+    ],
+    "detail_id": "elmo-motion-control"
+  },
+  {
+    "id": "galil-motion-control",
+    "name": "Galil Motion Control",
+    "aliases": [
+      "Galil"
+    ],
+    "one_liner": "专做独立多轴运动控制器与 PLC，覆盖工业机器人及精密设备。",
+    "role": "部件",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "control.coordination"
+    ],
+    "detail_id": "galil-motion-control"
+  },
+  {
+    "id": "acs-motion-control",
+    "name": "ACS Motion Control",
+    "aliases": [
+      "ACS"
+    ],
+    "one_liner": "以 EtherCAT 控制器、伺服驱动和实时软件服务精密多轴设备。",
+    "role": "控制平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "perception"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "perception.proprioception"
+    ],
+    "detail_id": "acs-motion-control"
+  },
+  {
+    "id": "acontis",
+    "name": "acontis technologies",
+    "aliases": [
+      "acontis",
+      "EC-Master"
+    ],
+    "one_liner": "提供 EtherCAT 主站与实时以太网软件，是多轴控制系统的底层通信构件。",
+    "role": "软件",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.execution"
+    ],
+    "detail_id": "acontis"
+  },
+  {
+    "id": "yaskawa-electric",
+    "name": "安川电机",
+    "aliases": [
+      "Yaskawa Electric",
+      "MOTOMAN"
+    ],
+    "one_liner": "同时经营工业机器人、伺服驱动、机器控制器和变频器。",
+    "role": "整机与部件",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "actuation",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "actuation.rotary",
+      "control.execution"
+    ],
+    "detail_id": "yaskawa-electric"
+  },
+  {
+    "id": "moog",
+    "name": "穆格 Moog",
+    "aliases": [
+      "Moog Inc."
+    ],
+    "one_liner": "提供电动与液压执行器、伺服驱动及控制软件，覆盖工业和特种机器人。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation",
+      "control"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "actuation.linear",
+      "control.execution"
+    ],
+    "detail_id": "moog"
+  },
+  {
+    "id": "novanta-celera-motion",
+    "name": "Novanta / Celera Motion",
+    "aliases": [
+      "Celera Motion",
+      "Novanta Robotics & Automation"
+    ],
+    "one_liner": "Novanta 旗下 Celera Motion 等品牌组合覆盖机器人运动链条的驱动、反馈与执行。",
+    "role": "部件",
+    "primary_entry_id": "actuation",
+    "entry_ids": [
+      "actuation",
+      "perception",
+      "control"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "perception.proprioception",
+      "control.execution",
+      "perception.contact"
+    ],
+    "detail_id": "novanta-celera-motion"
+  },
+  {
+    "id": "heidenhain",
+    "name": "海德汉 HEIDENHAIN",
+    "aliases": [
+      "DR. JOHANNES HEIDENHAIN"
+    ],
+    "one_liner": "以旋转和角度编码器为机器人关节提供位置与速度反馈。",
+    "role": "部件",
+    "primary_entry_id": "perception",
+    "entry_ids": [
+      "perception"
+    ],
+    "topic_ids": [
+      "perception.proprioception"
+    ],
+    "detail_id": "heidenhain"
+  },
+  {
+    "id": "codesys-group",
+    "name": "CODESYS Group",
+    "aliases": [
+      "CODESYS GmbH",
+      "3S-Smart Software Solutions"
+    ],
+    "one_liner": "以 CODESYS SoftMotion Robotics 为可编程控制器提供机器人运动学软件。",
+    "role": "软件",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.coordination",
+      "control.execution"
+    ],
+    "detail_id": "codesys-group"
+  },
+  {
+    "id": "inovance",
+    "name": "汇川技术",
+    "aliases": [
+      "Inovance",
+      "深圳市汇川技术股份有限公司"
+    ],
+    "one_liner": "从工业伺服与控制系统延伸到机器人整机和人形机器人关键部件。",
+    "role": "部件与整机",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "actuation",
+      "body"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "actuation.rotary",
+      "body.fixed"
+    ],
+    "detail_id": "inovance"
+  },
+  {
+    "id": "leadshine",
+    "name": "雷赛智能",
+    "aliases": [
+      "Leadshine",
+      "深圳市雷赛智能控制股份有限公司"
+    ],
+    "one_liner": "从步进、伺服和运动控制器扩展到移动机器人及人形机器人核心部件。",
+    "role": "部件",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "actuation"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "actuation.rotary"
+    ],
+    "detail_id": "leadshine"
+  },
+  {
+    "id": "googol-technology",
+    "name": "固高科技",
+    "aliases": [
+      "Googol Technology",
+      "固高科技股份有限公司"
+    ],
+    "one_liner": "以运动控制器为核心，扩展驱动器、编码器及机器人驱控系统。",
+    "role": "控制平台",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "control.coordination"
+    ],
+    "detail_id": "googol-technology"
+  },
+  {
+    "id": "estun",
+    "name": "埃斯顿",
+    "aliases": [
+      "ESTUN",
+      "南京埃斯顿自动化股份有限公司"
+    ],
+    "one_liner": "同时供应工业机器人整机、机器人专用控制器、伺服系统及运动控制软件。",
+    "role": "整机与部件",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control",
+      "actuation"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "control.execution",
+      "actuation.rotary"
+    ],
+    "detail_id": "estun"
+  },
+  {
+    "id": "hcfa",
+    "name": "禾川科技",
+    "aliases": [
+      "HCFA",
+      "浙江禾川科技股份有限公司"
+    ],
+    "one_liner": "面向 OEM 设备供应伺服、PLC、编码器及机器人控制系统。",
+    "role": "部件",
+    "primary_entry_id": "control",
+    "entry_ids": [
+      "control",
+      "perception"
+    ],
+    "topic_ids": [
+      "control.execution",
+      "perception.proprioception"
+    ],
+    "detail_id": "hcfa"
+  },
+  {
+    "id": "delta-electronics",
+    "name": "台达电子",
+    "aliases": [
+      "Delta Electronics",
+      "Delta"
+    ],
+    "one_liner": "以机器人控制器、伺服驱动和运动控制软件组成工业自动化产品线。",
+    "role": "整机与部件",
+    "primary_entry_id": "body",
+    "entry_ids": [
+      "body",
+      "control"
+    ],
+    "topic_ids": [
+      "body.fixed",
+      "control.execution"
+    ],
+    "detail_id": "delta-electronics"
+  },
+  {
+    "id": "dh-robotics",
+    "name": "大寰机器人",
+    "aliases": [
+      "DH Robotics",
+      "大寰"
+    ],
+    "one_liner": "提供平行夹爪、自适应夹爪和五指灵巧手，服务机器人抓取与操作。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand"
+    ],
+    "topic_ids": [
+      "hand.gripper",
+      "hand.linkage"
+    ],
+    "detail_id": "dh-robotics"
+  },
+  {
+    "id": "brainco",
+    "name": "强脑科技 BrainCo",
+    "aliases": [
+      "强脑科技",
+      "BrainCo"
+    ],
+    "one_liner": "提供 Revo 系列五指仿生手，并公开用于开发和展示的机器人描述模型。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "actuation",
+      "control",
+      "perception"
+    ],
+    "topic_ids": [
+      "actuation.rotary",
+      "control.execution",
+      "perception.contact"
+    ],
+    "detail_id": "brainco"
+  },
+  {
+    "id": "wonik-robotics",
+    "name": "Wonik Robotics",
+    "aliases": [
+      "원익로보틱스",
+      "Allegro Hand"
+    ],
+    "one_liner": "提供Allegro系列多指机器人手，服务抓取与操作研究。",
+    "role": "部件",
+    "primary_entry_id": "hand",
+    "entry_ids": [
+      "hand",
+      "control"
+    ],
+    "topic_ids": [
+      "hand.geared",
+      "control.execution"
+    ],
+    "detail_id": "wonik-robotics"
+  }
+]
