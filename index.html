@@ -1,18 +1,8 @@
-<!doctype html><html lang="zh"><head><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="favicon.ico"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Robot Anatomy · 机器人技术与公司图谱</title><link rel="stylesheet" href="style.css"></head><body>
-<div id="card">
-<svg id="art" xmlns="http://www.w3.org/2000/svg"><defs>
-<pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="3" stroke="#5a5a5e" stroke-width=".55"/></pattern>
-<pattern id="hatchk" width="2.4" height="2.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.4" stroke="#1a1a1e" stroke-width=".55"/></pattern>
-<filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
-<marker id="ar" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L6,3L0,6Z" fill="#5a5a5e"/></marker>
-<marker id="arr" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L6,3L0,6Z" fill="#c4412a"/></marker>
-</defs><g id="world"></g></svg>
-<div id="hot"></div>
-<div class="corner tl" id="fig">Fig 3</div><div class="corner tr" id="title">HUMANOID · ROBOT ANATOMY ATLAS</div>
-<button class="corner bl" id="back">点击部位进入</button><button class="corner br" id="idxBtn">INDEX · 153</button>
-<div id="pop" class="hide"></div>
-<div id="sheet" class="hide"></div>
-</div>
-<script src="data.js"></script><script src="logos.js"></script><script src="draw.js"></script><script type="module" src="app.js"></script>
-</body></html>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="favicon.svg"><title>Robot Atlas · 人形机器人产业图谱</title><link rel="stylesheet" href="src/atlas.css?v=20261018-detail-polish-2"></head>
+<body><header><button id="home" class="wordmark">ROBOT ATLAS <span>人形机器人产业图谱</span></button><nav class="view-switch"><button data-layout="linked" aria-pressed="true">联动视图</button><button data-layout="network">公司全景</button><button data-layout="robot">机器人</button></nav><span id="inventory"></span></header>
+<div class="explore-bar"><div id="group-list"></div><div class="search-tools"><input id="global-search" type="search" placeholder="找公司、股票代码、技术" aria-label="搜索公司、股票代码、技术"><label class="listed-filter"><input id="listed-only" type="checkbox">上市相关</label><button id="clear-filters">全部</button></div></div>
+<main id="workspace" data-layout="linked"><section id="stage" aria-label="可旋转的机器人三维图谱"><div class="pane-label">01 / ROBOT<span id="configuration-label">双足 · 腱绳手</span></div><svg id="hotspot-lines" aria-hidden="true"></svg><div id="hotspots"></div><div class="scene-toolbar"><button id="back">整机</button><button id="reset">复位视角</button><button id="front">正面</button></div><div id="part-labels"></div><div id="scene-loading" role="status">正在加载三维图谱…</div><div id="scene-error" class="hidden" role="alert"></div><div id="scene-controls" class="hidden"></div><div id="scene-footer"><span id="scene-caption">点部位，看技术与公司</span><span>拖动旋转</span></div></section>
+<section id="network-panel"><div class="network-heading"><div class="pane-label">02 / COMPANY NETWORK</div><h1 id="network-title">一台机器人，连接整个产业</h1><p id="network-subtitle">公司 × 技术 × 合作关系</p></div><div id="network-host"></div><div id="compact-companies"></div><div id="relation-popover" class="hidden"></div><div class="network-legend"><label><input id="technology-edges" type="checkbox" checked>技术环节</label><label><input id="relation-edges" type="checkbox" checked>公司关系</label><span class="legend-dot">上市相关</span></div><div class="network-tools"><button id="zoom-out" aria-label="缩小公司图">−</button><button id="zoom-in" aria-label="放大公司图">＋</button><button id="zoom-fit">全景</button></div></section>
+<aside id="sidebar"><div id="selection-info"></div><div id="topic-tabs"></div><div id="company-detail"></div><div class="section-heading"><h2 id="company-list-title">从公司认识机器人</h2><span id="related-count"></span></div><div id="companies"></div><div id="compare-bar" class="hidden"></div></aside></main>
+<dialog id="company-dialog"><div class="dialog-top"><span>ROBOT ATLAS / 公司资料</span><button id="dialog-close" aria-label="关闭资料">关闭 ×</button></div><div id="dialog-content"></div></dialog><script src="data.js"></script><script src="logos.js"></script><script type="module" src="src/app-ui.js?v=detail-polish-2"></script></body></html>

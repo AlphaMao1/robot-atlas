@@ -9,3 +9,5 @@ node_modules/
 Thumbs.db
 *.zip
 local/
+
+.build/

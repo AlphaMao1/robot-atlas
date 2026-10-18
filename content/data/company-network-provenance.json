@@ -1,0 +1,4729 @@
+{
+  "asOf": "2026-10-18",
+  "originalRelationshipArchive": [
+    {
+      "companyId": "nvidia",
+      "company": "Hugging Face",
+      "type": "拟收购",
+      "description": "2026年9月宣布收购协议，仍待交割。",
+      "source_ids": [
+        "existing:NVIDIA_MA"
+      ],
+      "sourceUrls": [
+        "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+      ]
+    },
+    {
+      "companyId": "nvidia",
+      "company": "小鹏 IRON",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "nvidia",
+      "company": "1X",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "google-deepmind",
+      "company": "Shadow Robot",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "google-deepmind",
+      "company": "Apptronik",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "google-deepmind",
+      "company": "宇树科技",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "tesla-optimus",
+      "company": "拓普集团",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "openai",
+      "company": "Figure AI",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "openai",
+      "company": "Hugging Face",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "openai",
+      "company": "Scale AI",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "catl",
+      "company": "银河通用",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "catl",
+      "company": "苏度科技",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "catl",
+      "company": "现代汽车",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "qualcomm",
+      "company": "NEURA Robotics",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "xiaomi-robotics",
+      "company": "谷歌 DeepMind",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "figure-ai",
+      "company": "OpenAI",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "figure-ai",
+      "company": "PSYONIC",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "scale-ai",
+      "company": "OpenAI",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "scale-ai",
+      "company": "Trossen Robotics",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "unitree",
+      "company": "RealSense",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "unitree",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "unitree",
+      "company": "FieldAI",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "lg-electronics",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "sanhua",
+      "company": "绿的谐波",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "sanhua",
+      "company": "宇树科技",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "skild-ai",
+      "company": "优傲机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "skild-ai",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "skild-ai",
+      "company": "富士康",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "kawasaki-robotics",
+      "company": "Dexterity",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "hugging-face",
+      "company": "NVIDIA",
+      "type": "拟被收购",
+      "description": "2026年9月宣布约129.303亿美元收购协议，仍待交割。",
+      "source_ids": [
+        "existing:NVIDIA_MA"
+      ],
+      "sourceUrls": [
+        "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+      ]
+    },
+    {
+      "companyId": "hugging-face",
+      "company": "亚马逊",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "hugging-face",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "tuopu",
+      "company": "宇树科技",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "world-labs",
+      "company": "AMD",
+      "type": "拟被收购",
+      "description": "2026年9月签署约82亿美元股票收购协议，预计年底前交割。",
+      "source_ids": [
+        "existing:AMD_MA"
+      ],
+      "sourceUrls": [
+        "https://newsroom.amd.com/news/amd-acquire-world-labs/"
+      ]
+    },
+    {
+      "companyId": "world-labs",
+      "company": "Trossen Robotics",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "horizon-robotics",
+      "company": "比亚迪",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "leaderdrive",
+      "company": "三花智控",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "leaderdrive",
+      "company": "优傲机器人",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "xpeng-iron",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "xpeng-iron",
+      "company": "蓝思科技",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agibot",
+      "company": "大晓机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agibot",
+      "company": "星尘智能",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agibot",
+      "company": "因时机器人",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "neura-robotics",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "neura-robotics",
+      "company": "舍弗勒",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "neura-robotics",
+      "company": "速腾聚创",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "schaeffler",
+      "company": "NEURA Robotics",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "schaeffler",
+      "company": "Humanoid",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "schaeffler",
+      "company": "小鹏 IRON",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "rainbow-robotics",
+      "company": "SFA",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "rainbow-robotics",
+      "company": "World Labs",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "general-intuition",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "physical-intelligence",
+      "company": "Hugging Face",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "physical-intelligence",
+      "company": "星海图",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "physical-intelligence",
+      "company": "Trossen Robotics",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "apptronik",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "apptronik",
+      "company": "GXO",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "apptronik",
+      "company": "谷歌 DeepMind",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "orbbec",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "orbbec",
+      "company": "蚂蚁灵波",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "orbbec",
+      "company": "优傲机器人",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "ubtech",
+      "company": "BAIC",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "ubtech",
+      "company": "富士康",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "ubtech",
+      "company": "比亚迪",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "harmonic-drive-systems",
+      "company": "波士顿动力",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "mind-robotics",
+      "company": "Rivian",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "sharpa",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "sharpa",
+      "company": "宇树科技",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "sharpa",
+      "company": "禾赛科技",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "ouster",
+      "company": "FieldAI",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "generalist-ai",
+      "company": "优傲机器人",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "linkerhand",
+      "company": "奥比中光",
+      "type": "合作",
+      "description": "双方披露视觉模组合作及眼手协同共研。",
+      "source_ids": [
+        "existing:L7"
+      ],
+      "sourceUrls": [
+        "https://www.orbbec.com.cn/index/News/info.html?cate=31&id=379"
+      ]
+    },
+    {
+      "companyId": "linkerhand",
+      "company": "万凯新材",
+      "type": "产业合作",
+      "description": "万凯披露关联合资公司提供结构件及组装配套；当时订单较少。",
+      "source_ids": [
+        "existing:L6"
+      ],
+      "sourceUrls": [
+        "https://file.finance.sina.com.cn/cn/diaoyan/jgdy/2026/2026-05/2026-05-13/10180310_1.PDF"
+      ]
+    },
+    {
+      "companyId": "linkerhand",
+      "company": "三星电子",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "galbot",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "galbot",
+      "company": "现代汽车",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "galbot",
+      "company": "大晓机器人",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "x2-robotics",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "galaxea-ai",
+      "company": "Physical Intelligence",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "galaxea-ai",
+      "company": "原力灵机",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "galaxea-ai",
+      "company": "因时机器人",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agility-robotics",
+      "company": "亚马逊",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agility-robotics",
+      "company": "谷歌 DeepMind",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agility-robotics",
+      "company": "GXO",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "limx-dynamics",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "astribot",
+      "company": "中科创达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "astribot",
+      "company": "可靠股份",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "astribot",
+      "company": "蚂蚁灵波",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "hesai",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "hesai",
+      "company": "原力灵机",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "fieldai",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "fieldai",
+      "company": "波士顿动力",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "fieldai",
+      "company": "宇树科技",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "lightwheel",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "lightwheel",
+      "company": "Genesis AI",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "lightwheel",
+      "company": "谷歌 DeepMind",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "sudo-ai",
+      "company": "宁德时代",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "dexterity",
+      "company": "Sanmina",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "dexterity",
+      "company": "川崎机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "dexterity",
+      "company": "联邦快递",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "pudu-robotics",
+      "company": "RealSense",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "paxini",
+      "company": "大晓机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "paxini",
+      "company": "比亚迪",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "paxini",
+      "company": "优傲机器人",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "tianji-robotics",
+      "company": "自变量机器人",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "engineai",
+      "company": "立讯精密",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "engineai",
+      "company": "速腾聚创",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "robotera",
+      "company": "Skild AI",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "robotera",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "spirit-ai",
+      "company": "舍弗勒",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "spirit-ai",
+      "company": "宁德时代",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "spirit-ai",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "humanoid",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "humanoid",
+      "company": "舍弗勒",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "fourier-intelligence",
+      "company": "maxon",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "fourier-intelligence",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "fourier-intelligence",
+      "company": "蚂蚁灵波",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "boston-dynamics",
+      "company": "现代汽车",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "boston-dynamics",
+      "company": "亚马逊",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "boston-dynamics",
+      "company": "谷歌 DeepMind",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agile-robots",
+      "company": "谷歌 DeepMind",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agile-robots",
+      "company": "Physical Intelligence",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "agile-robots",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "flexiv",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "flexiv",
+      "company": "Generalist AI",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "flexiv",
+      "company": "OnRobot",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "robosense",
+      "company": "众擎机器人",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "dyna-robotics",
+      "company": "Monster Laundry",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "dyna-robotics",
+      "company": "舞肌科技",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "realsense",
+      "company": "宇树科技",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "realsense",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "realsense",
+      "company": "普渡机器人",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "universal-robots",
+      "company": "Robotiq",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "universal-robots",
+      "company": "OnRobot",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "universal-robots",
+      "company": "Shadow Robot",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "ati-industrial-automation",
+      "company": "优傲机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "one-x",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "one-x",
+      "company": "殷拓集团",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "one-x",
+      "company": "光轮智能",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "build-ai",
+      "company": "Hugging Face",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "enchanted-tools",
+      "company": "谷歌 DeepMind",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "enchanted-tools",
+      "company": "maxon",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "gelsight",
+      "company": "英伟达",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "genesis-ai",
+      "company": "光轮智能",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "genesis-ai",
+      "company": "舞肌科技",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "maxon",
+      "company": "傅利叶",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "maxon",
+      "company": "Enchanted Tools",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "monster-laundry",
+      "company": "达纳灵动",
+      "type": "应用场景",
+      "description": "底稿列示洗衣折叠作业。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "onrobot",
+      "company": "优傲机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "onrobot",
+      "company": "非夕科技",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "psyonic",
+      "company": "英伟达",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "psyonic",
+      "company": "优傲机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "psyonic",
+      "company": "Figure AI",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "rivian",
+      "company": "Mind Robotics",
+      "type": "关联业务",
+      "description": "底稿列示工厂训练与部署环境。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "robotiq",
+      "company": "优傲机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "robotiq",
+      "company": "谷歌 DeepMind",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "sanmina",
+      "company": "Dexterity",
+      "type": "制造合作线索",
+      "description": "底稿列示 Mech 制造。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "sfa",
+      "company": "Rainbow Robotics",
+      "type": "合作备忘录",
+      "description": "底稿列示自主制造合作备忘录。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "shadow-robot",
+      "company": "谷歌 DeepMind",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "shadow-robot",
+      "company": "OpenAI",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "shadow-robot",
+      "company": "优傲机器人",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "standard-intelligence",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "trossen-robotics",
+      "company": "Physical Intelligence",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "trossen-robotics",
+      "company": "RealSense",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "dexmal",
+      "company": "Hugging Face",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "dexmal",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "coco-healthcare",
+      "company": "星尘智能",
+      "type": "合作",
+      "description": "底稿列示康养机器人合作。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "inspire-robots",
+      "company": "宇树科技",
+      "type": "开发接入",
+      "description": "宇树官方仓库给出 G1 配 Inspire DFX 的部署路径。",
+      "source_ids": [
+        "existing:I6"
+      ],
+      "sourceUrls": [
+        "https://github.com/unitreerobotics/xr_teleoperate"
+      ]
+    },
+    {
+      "companyId": "inspire-robots",
+      "company": "优必选",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "ace-robotics",
+      "company": "帕西尼",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "ace-robotics",
+      "company": "银河通用",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "ace-robotics",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "hitachi",
+      "company": "思灵机器人",
+      "type": "合作",
+      "description": "底稿列示工厂 Physical AI 共创。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "archon-robotics",
+      "company": "宇树科技",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "noematrix",
+      "company": "优必选",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "noematrix",
+      "company": "非夕科技",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "fedex",
+      "company": "Dexterity",
+      "type": "部署合作",
+      "description": "底稿列示黑格斯敦设施的机器人部署。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "wuji-robotics",
+      "company": "Genesis AI",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "wuji-robotics",
+      "company": "逐际动力",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "wuji-robotics",
+      "company": "英伟达",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "robbyant",
+      "company": "奥比中光",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "robbyant",
+      "company": "Hugging Face",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "robbyant",
+      "company": "优傲机器人",
+      "type": "供应商",
+      "description": "原站列为供应商，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "schunk",
+      "company": "优傲机器人",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "schunk",
+      "company": "舍弗勒",
+      "type": "合作方",
+      "description": "原站列为合作方，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "schunk",
+      "company": "NEURA Robotics",
+      "type": "客户",
+      "description": "原站列为客户，具体项目待核。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "din-tai-fung",
+      "company": "达纳灵动",
+      "type": "应用场景",
+      "description": "底稿列示餐巾折叠作业。",
+      "source_ids": [
+        "existing:SNAP"
+      ],
+      "sourceUrls": [
+        "https://xiaotong.me/RobotOverflow/"
+      ]
+    },
+    {
+      "companyId": "rlwrld",
+      "company": "CJ Logistics",
+      "type": "投资及工业数据合作",
+      "description": "物流场景伙伴和战略支持方",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://www.rlwrld.ai/en/news/62"
+      ]
+    },
+    {
+      "companyId": "covariant",
+      "company": "Amazon",
+      "type": "模型许可",
+      "description": "亚马逊取得机器人基础模型非独占许可，并招聘约四分之一员工",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://www.aboutamazon.com/news/company-news/amazon-covariant-ai-robots"
+      ]
+    },
+    {
+      "companyId": "intrinsic",
+      "company": "Google",
+      "type": "内部团队",
+      "description": "2026年加入Google并继续发展Intrinsic平台",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://www.intrinsic.ai/blog/posts/intrinsic-joins-google-to-accelerate-physical-ai"
+      ]
+    },
+    {
+      "companyId": "intrinsic",
+      "company": "Foxconn",
+      "type": "平台客户或合作",
+      "description": "公司公告称富士康等制造企业使用其平台",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://www.intrinsic.ai/blog/posts/intrinsic-joins-google-to-accelerate-physical-ai"
+      ]
+    },
+    {
+      "companyId": "intrinsic",
+      "company": "Google",
+      "type": "所属集团",
+      "description": "2026 年从 Alphabet Other Bet 进入 Google。",
+      "source_ids": [
+        "controllers_components:s2"
+      ],
+      "sourceUrls": [
+        "https://blog.google/alphabet/intrinsic-joins-google/"
+      ]
+    },
+    {
+      "companyId": "sereact",
+      "company": "Zalando",
+      "type": "战略投资",
+      "description": "参与B轮追加投资",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://sereact.ai/posts/zalando-strategic-investment"
+      ]
+    },
+    {
+      "companyId": "sereact",
+      "company": "Daimler Truck",
+      "type": "客户",
+      "description": "仓储及物流操作场景",
+      "source_ids": [
+        "brain_world_models:s2"
+      ],
+      "sourceUrls": [
+        "https://sereact.ai/posts/series-b"
+      ]
+    },
+    {
+      "companyId": "nomagic",
+      "company": "Arvato",
+      "type": "客户",
+      "description": "官网2025年公告所列已部署客户之一",
+      "source_ids": [
+        "brain_world_models:s2"
+      ],
+      "sourceUrls": [
+        "https://nomagic.ai/news/nomagic-secures-44-million-investment-to-drive-ai-innovation-in-robotics/"
+      ]
+    },
+    {
+      "companyId": "realtime-robotics",
+      "company": "Mitsubishi Electric",
+      "type": "投资与技术合作",
+      "description": "2019年起合作，2024年追加投资并计划扩大技术应用",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://www.mitsubishielectric.com/en/pr/2024/0527/"
+      ]
+    },
+    {
+      "companyId": "micropsi-industries",
+      "company": "Siemens Energy",
+      "type": "客户",
+      "description": "在生产中使用MIRAI",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://www.micropsi-industries.com/blog/micropsi-industries-secures-30m-in-series-b"
+      ]
+    },
+    {
+      "companyId": "micropsi-industries",
+      "company": "KUKA",
+      "type": "产品适配",
+      "description": "2024年MIRAI向KUKA机器人用户开放",
+      "source_ids": [
+        "brain_world_models:s2"
+      ],
+      "sourceUrls": [
+        "https://www.micropsi-industries.com/blog/mirai-and-kuka-robots-now-compatible"
+      ]
+    },
+    {
+      "companyId": "inbolt",
+      "company": "Stellantis",
+      "type": "客户",
+      "description": "公告所列制造业客户之一",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://www.inbolt.com/resources/newsroom/inbolt-raises-11m-funding/"
+      ]
+    },
+    {
+      "companyId": "inbolt",
+      "company": "Toyota",
+      "type": "客户",
+      "description": "公告所列制造业客户之一",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://www.inbolt.com/resources/newsroom/inbolt-raises-11m-funding/"
+      ]
+    },
+    {
+      "companyId": "wandelbots",
+      "company": "Schaeffler",
+      "type": "应用合作",
+      "description": "将NOVA与NVIDIA Omniverse用于工业自动化验证",
+      "source_ids": [
+        "brain_world_models:s2"
+      ],
+      "sourceUrls": [
+        "https://www.wandelbots.com/news/wandelbots-collaboration-with-nvidia-and-schaeffler"
+      ]
+    },
+    {
+      "companyId": "wandelbots",
+      "company": "Microsoft",
+      "type": "云平台合作",
+      "description": "NOVA作为Azure SaaS提供",
+      "source_ids": [
+        "brain_world_models:s3"
+      ],
+      "sourceUrls": [
+        "https://www.wandelbots.com/news/wandelbots-bietet-physical-ai-f%C3%BCr-die-industrie-auf-microsoft-azure-an"
+      ]
+    },
+    {
+      "companyId": "wandelbots",
+      "company": "舍弗勒",
+      "type": "公开合作",
+      "description": "在工业自动化中展示 NOVA 与仿真、实体产线连接。",
+      "source_ids": [
+        "controllers_components:s4"
+      ],
+      "sourceUrls": [
+        "https://www.wandelbots.com/news/wandelbots-collaboration-with-nvidia-and-schaeffler"
+      ]
+    },
+    {
+      "companyId": "wandelbots",
+      "company": "英伟达",
+      "type": "公开合作",
+      "description": "NOVA 与 NVIDIA Omniverse 协作展示。",
+      "source_ids": [
+        "controllers_components:s4"
+      ],
+      "sourceUrls": [
+        "https://www.wandelbots.com/news/wandelbots-collaboration-with-nvidia-and-schaeffler"
+      ]
+    },
+    {
+      "companyId": "mimic-robotics",
+      "company": "Audi",
+      "type": "测试与部署",
+      "description": "在工业操作任务上测试FLUX-mimic",
+      "source_ids": [
+        "brain_world_models:s2"
+      ],
+      "sourceUrls": [
+        "https://www.mimicrobotics.com/blog/introducing-flux-mimic"
+      ]
+    },
+    {
+      "companyId": "mimic-robotics",
+      "company": "Black Forest Labs",
+      "type": "模型研发合作",
+      "description": "联合开发FLUX-mimic视频动作模型",
+      "source_ids": [
+        "brain_world_models:s2"
+      ],
+      "sourceUrls": [
+        "https://www.mimicrobotics.com/blog/introducing-flux-mimic"
+      ]
+    },
+    {
+      "companyId": "wayve",
+      "company": "Uber",
+      "type": "Robotaxi合作与里程碑投资",
+      "description": "计划通过Uber车队部署Wayve AI Driver",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://wayve.ai/press/series-d/"
+      ]
+    },
+    {
+      "companyId": "waabi",
+      "company": "Uber",
+      "type": "Robotaxi合作与未来投资",
+      "description": "计划通过Uber平台部署Waabi Driver",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://waabi.ai/insights/waabi-secures-1-billion-in-new-funding-to-lead-physical-ai-revolution"
+      ]
+    },
+    {
+      "companyId": "unbounded-dynamics",
+      "company": "远景科技集团",
+      "type": "战略投资与合作",
+      "description": "探索具身智能与能源场景结合",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://invest.beijing.gov.cn/zwgk/sqgzdt/202605/t20260506_4638010.html"
+      ]
+    },
+    {
+      "companyId": "xyz-eai",
+      "company": "北京智源人工智能研究院",
+      "type": "孵化",
+      "description": "公司由智源研究院深度孵化",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://xyz-eai.com/about.html"
+      ]
+    },
+    {
+      "companyId": "xyz-eai",
+      "company": "中力股份",
+      "type": "联合方案",
+      "description": "共同发布具身装卸技术方案",
+      "source_ids": [
+        "brain_world_models:s1"
+      ],
+      "sourceUrls": [
+        "https://xyz-eai.com/about.html"
+      ]
+    },
+    {
+      "companyId": "bosch-rexroth",
+      "company": "CIMCORP",
+      "type": "公开应用案例",
+      "description": "使用 ctrlX 自动化方案优化物流机器人，ctrlX MOTION 用于笛卡尔机器人。",
+      "source_ids": [
+        "controllers_components:s2"
+      ],
+      "sourceUrls": [
+        "https://apps.boschrexroth.com/microsites/ctrlx-automation/en/solutions/handling/"
+      ]
+    },
+    {
+      "companyId": "br-industrial-automation",
+      "company": "ABB",
+      "type": "所属集团",
+      "description": "ABB 于 2017 年完成收购；本卡为 B&R 业务品牌。",
+      "source_ids": [
+        "controllers_components:s3"
+      ],
+      "sourceUrls": [
+        "https://global.abb/group/en/investors/overview/acquisitions-and-disposals"
+      ]
+    },
+    {
+      "companyId": "kollmorgen",
+      "company": "Regal Rexnord",
+      "type": "所属集团",
+      "description": "Kollmorgen 是 Regal Rexnord 旗下品牌。",
+      "source_ids": [
+        "controllers_components:s3"
+      ],
+      "sourceUrls": [
+        "https://www.kollmorgen.com/en-us/products/tech-sheets/tbm2g-environment-propulsion"
+      ]
+    },
+    {
+      "companyId": "acs-motion-control",
+      "company": "Physik Instrumente (PI) Group",
+      "type": "所属集团",
+      "description": "ACS 于 2017 年加入 PI Group。",
+      "source_ids": [
+        "controllers_components:s2"
+      ],
+      "sourceUrls": [
+        "https://acsmotioncontrol.com/about-us/"
+      ]
+    },
+    {
+      "companyId": "novanta-celera-motion",
+      "company": "Novanta",
+      "type": "品牌归属",
+      "description": "Celera Motion 为 Novanta 机器人与自动化业务品牌；本卡合并统计。",
+      "source_ids": [
+        "controllers_components:s2"
+      ],
+      "sourceUrls": [
+        "https://www.novantaims.com/news/about/"
+      ]
+    },
+    {
+      "companyId": "dh-robotics",
+      "company": "UFACTORY",
+      "type": "开发接入",
+      "description": "公开夹爪接入 xArm 的接线与控制示例；不等于整机采购量。",
+      "source_ids": [
+        "prior_research:D7"
+      ],
+      "sourceUrls": [
+        "https://docs.supportarticle.ufactory.cc/support_articles/software/how-to-use-ag-160-95-gripper-on-xarm-tool-end.html"
+      ]
+    },
+    {
+      "companyId": "dh-robotics",
+      "company": "Universal Robots",
+      "type": "平台上架",
+      "description": "优傲商城列有大寰夹爪及安装套件；平台上架不等于优傲采购。",
+      "source_ids": [
+        "prior_research:D6"
+      ],
+      "sourceUrls": [
+        "https://www.universal-robots.com/marketplace/products/01tP40000071NMyIAM/"
+      ]
+    }
+  ],
+  "listingProvenance": [
+    {
+      "companyId": "nvidia",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+        "https://www.nvidia.com/",
+        "https://ycharts.com/companies/NVDA/market_cap",
+        "https://blogs.nvidia.com/blog/france-ecosystem-agentic-computing/",
+        "https://www.eweek.com/news/nvidia-figure-ai-1-billion-investment-humanoid-robots/",
+        "https://www.jiemian.com/article/15144180.html",
+        "https://www.skild.ai/blogs/physical-self-play",
+        "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/",
+        "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+        "https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/",
+        "https://www.skild.ai/blogs/skild-crosses-100m-arr",
+        "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+        "https://www.figure.ai/news/figure-and-nscale-sign-strategic-partnership",
+        "https://www.prnewswire.com/news-releases/caterpillar-and-fieldai-advance-ai-powered-industrial-innovation-302866862.html",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Jetson-Orin-Nano-2-Robotics-Computer-to-Redefine-Entry-Level-Edge-AI/default.aspx",
+        "https://openai.com/index/openai-joins-ports-pike-project/",
+        "https://www.prnewswire.com/news-releases/lg-to-unveil-its-next-gen-humanoid-robot-built-on-nvidia-isaac-gr00t-302851583.html",
+        "https://investor.nvidia.com/news/press-release-details/2026/Japans-Robotics-and-Manufacturing-Leaders-Build-on-NVIDIA-Cosmos-to-Advance-Physical-AI-Frontier/default.aspx",
+        "https://blogs.nvidia.com/blog/hugging-face-lerobot-models-frameworks-open-robotics/",
+        "https://www.psyonic.io/news/press-release-psyonic-amp-nvidia-officially-announce-collaboration-at-nvidia-gtc-2026-ys33w"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "NVDA",
+        "NASDAQ"
+      ]
+    },
+    {
+      "companyId": "google-deepmind",
+      "status": "部门",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://deepmind.google/",
+        "https://ycharts.com/companies/GOOG/market_cap",
+        "https://developers.googleblog.com/gemini-4-argon-for-robotics",
+        "https://theaiinsider.tech/2026/10/13/google-deepmind-to-open-robotics-lab-in-boston-area/",
+        "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "GOOGL",
+        "NASDAQ",
+        "Alphabet"
+      ]
+    },
+    {
+      "companyId": "tesla-optimus",
+      "status": "部门",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.tesla.com/AI",
+        "https://ycharts.com/companies/TSLA/market_cap",
+        "https://teslanorth.com/2026/10/08/tesla-optimus-tactile-sensor-patent/",
+        "https://tech.yahoo.com/home/articles/tesla-targets-1-000-optimus-151700577.html",
+        "https://notateslaapp.com/news/4763/tesla-cuts-ram-on-ai5-and-ai6-chips-to-boost-production",
+        "https://electrek.co/2026/09/25/tesla-optimus-production-ramp-hands-ai-generalization-problems/",
+        "https://www.thepaper.cn/newsDetail_forward_34113571",
+        "https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "TSLA",
+        "NASDAQ",
+        "Tesla"
+      ]
+    },
+    {
+      "companyId": "catl",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.catl.com/",
+        "https://stockanalysis.com/quote/she/300750/",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0430/2026043003336.pdf",
+        "https://www.catl.com/news/10153.html",
+        "https://news.fudan.edu.cn/2026/0717/c235a149902/page.htm"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "300750",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "qualcomm",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.qualcomm.com/",
+        "https://stockanalysis.com/stocks/qcom/market-cap/",
+        "https://www.qualcomm.com/news/releases/2026/09/qualcomm-to-acquire-picknik-to-advance-the-future-of-open-roboti",
+        "https://www.qualcomm.com/developer/blog/2026/09/accelerating-robotics-development-dragonwing-iq8-dragonwing-iq9",
+        "https://neura-robotics.com/neura-robotics-seco-partnership-physical-ai-europe/"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "QCOM",
+        "NASDAQ"
+      ]
+    },
+    {
+      "companyId": "abb-robotics",
+      "status": "部门",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.abb.com/global/en/areas/robotics",
+        "https://stockanalysis.com/quote/otc/ABBNY/market-cap/",
+        "https://www.abb.com/global/en/areas/robotics/industries",
+        "https://robotics247.com/article/ciif-2026-abb-robotics-introduces-two-new-robots-for-precision-manufacturing-and-expands-omnicore-eyemotion-with-ai-robot-trainer"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "ABBN",
+        "SIX",
+        "ABB"
+      ]
+    },
+    {
+      "companyId": "midea",
+      "status": "部门",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.midea.com.cn/zh/about-midea",
+        "https://cdn.financialreports.eu/financialreports/media/filings/49107/2026/RNS/49107_rns_2026-09-15_39289e47-c2b1-4e88-9cdf-0553db0aa439.pdf",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0829/2025082902375_c.pdf",
+        "https://www.midea.com/ph/news/midea-brings-simply-ideal-to-life-at-ifa-20260"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "000333",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "xiaomi-robotics",
+      "status": "部门",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://robotics.xiaomi.com/",
+        "https://ir.mi.com/static-files/b903a881-8143-44a3-b759-703653bbb043",
+        "https://www.youtube.com/watch?v=Q0Ma8k3WwCQ",
+        "https://m.jiemian.com/article/14953257.html",
+        "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+        "https://arxiv.org/abs/2607.11643"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "01810",
+        "HKEX",
+        "小米集团"
+      ]
+    },
+    {
+      "companyId": "unitree",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.unitree.com/",
+        "https://stockanalysis.com/quote/sha/688836/",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462415.PDF",
+        "https://www.techedt.com/openais-gpt-6-could-accelerate-robotics-breakthrough-by-next-year-says-unitree-founder",
+        "https://i.ifeng.com/c/8wvBu0LpZMo",
+        "https://github.com/unitreerobotics/unifolm-wla/blob/main/README.md",
+        "https://www.thepaper.cn/newsDetail_forward_34113571",
+        "https://www.therobotreport.com/unitree-shares-down-53-from-ipo-debut/",
+        "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml",
+        "https://www.hesaitech.com/cn/news/1510",
+        "https://investor.hesaitech.com/zh-hant/news-releases/news-release-details/hesai-group-reports-second-quarter-2026-unaudited-financial",
+        "https://www.mycaijing.com/article/detail/575283?source_id=40",
+        "https://www.antgroup.com/news-media/press-releases/1784275200000",
+        "https://arxiv.org/html/2607.06403v1"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "688836",
+        "SSE"
+      ]
+    },
+    {
+      "companyId": "lg-electronics",
+      "status": "部门",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://lg.com/",
+        "https://www.lg.com/global/investor-relations/stock-information/",
+        "https://www.koreaherald.com/article/10896787",
+        "https://www.prnewswire.com/news-releases/lg-to-unveil-its-next-gen-humanoid-robot-built-on-nvidia-isaac-gr00t-302851583.html"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "066570",
+        "KRX"
+      ]
+    },
+    {
+      "companyId": "sanhua",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.zjshc.com/",
+        "https://stockanalysis.com/quote/she/002050/",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401430.pdf",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300665_c.pdf",
+        "https://www.thepaper.cn/newsDetail_forward_34113571"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "002050",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "kawasaki-robotics",
+      "status": "部门",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://kawasakirobotics.com/",
+        "https://global.kawasaki.com/en/corp/ir/library/pdf/sta_260807-1e.pdf",
+        "https://global.kawasaki.com/news_260714-1e.pdf",
+        "https://www.digitimes.com/news/a20261012PD202/kawasaki-robotics-physical-ai-robot-industrial.html",
+        "https://www.prnewswire.com/news-releases/kawasaki-robotics-to-launch-cp110l-palletizer-in-north-america-at-pack-expo-302902460.html",
+        "https://www.khi.co.jp/pressrelease/detail/20261006_2.html",
+        "https://asia.nikkei.com/business/technology/kawasaki-heavy-aims-for-fully-autonomous-humanoid-ai-robot-by-2030",
+        "https://evertiq.com/design/2026-09-22-kawasaki-robotics-partners-with-dexterity-to-advance-warehouse-logistics"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "7012",
+        "TSE",
+        "川崎重工业"
+      ]
+    },
+    {
+      "companyId": "tuopu",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.tuopu.com/",
+        "https://stockanalysis.com/quote/sha/601689/",
+        "https://epaper.stcn.com/con/202402/08/content_2590322.html",
+        "https://www.thepaper.cn/newsDetail_forward_34113571",
+        "https://static.cninfo.com.cn/finalpage/2026-09-10/1225555878.PDF"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "601689",
+        "SSE"
+      ]
+    },
+    {
+      "companyId": "horizon-robotics",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.horizon.auto/",
+        "https://stockanalysis.com/quote/hkg/9660/",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0421/2025042100203.pdf",
+        "https://www.sohu.com/a/1077435981_122904337",
+        "https://www.horizon.auto/news/press/477"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "09660",
+        "HKEX"
+      ]
+    },
+    {
+      "companyId": "leaderdrive",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.leaderdrive.com/",
+        "https://stockanalysis.com/quote/sha/688017/",
+        "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-01-01/688017_20250101_19QP.pdf",
+        "https://epaper.cs.com.cn/zgzqb/html/2026-09/15/nw.D110000zgzqb_20260915_2-B064.htm",
+        "https://epaper.cs.com.cn/zgzqb/wap/html/2026-08/27/nw.D110000zgzqb_20260827_1-B202.htm"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "688017",
+        "SSE"
+      ]
+    },
+    {
+      "companyId": "xpeng-iron",
+      "status": "子公司",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.xiaopeng.com/airobot.html",
+        "https://ycharts.com/companies/XPEV/market_cap",
+        "https://www.sec.gov/Archives/edgar/data/1810997/000119312526361758/d46050dex991.htm",
+        "https://www.xpeng.com/au/news/01a0c826ab12a0c365408a028229001e",
+        "https://finance.biggo.com/news/f061dab7-1562-448d-9b3b-ad7edc320681",
+        "https://technode.com/2026/10/13/xpeng-plans-humanoid-robot-deliveries-in-2027-and-european-rollout-later-that-year/",
+        "https://www.forbes.com/sites/janeho/2026/10/12/forbes-global-ceo-conference-2026-chinese-ev-maker-xpeng-to-launch-humanoid-robots/",
+        "https://k.sina.com.cn/article_7879848900_1d5acf3c406803bbey.html"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "XPEV",
+        "NYSE",
+        "XPeng"
+      ]
+    },
+    {
+      "companyId": "schaeffler",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.schaeffler.com/en/",
+        "https://stockanalysis.com/quote/etr/SHA0/",
+        "https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88222017",
+        "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+        "https://www.schaeffler.de/en/news_media/press_releases/press_releases_detail.jsp?id=88212928",
+        "https://www.catl.com/news/10153.html",
+        "https://robotics.hexagon.com/aeon-trains-at-schaeffler-humanoid-gym/",
+        "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "SHA0",
+        "XETRA"
+      ]
+    },
+    {
+      "companyId": "rainbow-robotics",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://rainbow-robotics.com/",
+        "https://kind.krx.co.kr/external/2026/03/20/001000/20260320003808/11011.htm",
+        "https://en.sedaily.com/finance/2026/10/13/rainbow-robotics-files-first-korean-bid-for-fcc-waiver-on",
+        "https://www.koreajoongangdaily.com/business/sfa-signs-mou-with-rainbow-robotics-in-push-for-unmanned-factories-by-2030/12897735"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "277810",
+        "KOSDAQ"
+      ]
+    },
+    {
+      "companyId": "orbbec",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.orbbec.com/",
+        "https://stockanalysis.com/quote/sha/688322/",
+        "https://static.cninfo.com.cn/finalpage/2026-06-24/1225383995.PDF",
+        "https://chinaaidispatch.substack.com/p/orbbecs-sensors-grew-52-percent-and",
+        "https://www.orbbec.com.cn/index/News/info.html?cate=31&id=383",
+        "https://www.orbbec.com.cn/index/News/info.html?cate=31&id=380",
+        "https://www.orbbec.com.cn/index/News/info.html?cate=31&id=379",
+        "https://www.orbbec.com/news/orbbec-launches-robot-free-data-collection-hardware-platform-partners-with-robbyants-latest-model-to-accelerate-robotics-deployment/"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "688322",
+        "SSE"
+      ]
+    },
+    {
+      "companyId": "ubtech",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.ubtrobot.com/",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1002/2026100201963.pdf",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092401451.pdf",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf",
+        "https://autonews.gasgoo.com/articles/news/ubtech-faw-volkswagen-partner-on-humanoid-robots-for-logistics-and-smart-manufacturing-2108068987505434624",
+        "https://www.aqorda.kz/en/glava-gosudarstva-vstretilsya-so-starshim-prezidentom-ubtech-robotics-corp-chzhun-yunom-2583545",
+        "https://www.thepaper.cn/newsDetail_forward_34113571",
+        "https://www.lztz.gov.cn/tzdt/szjj/bs/202609/t20260914_3794462.html",
+        "https://www.mycaijing.com/article/detail/575283?source_id=40",
+        "https://www.ubtrobot.com/en/about/news/826574022332485",
+        "https://www.ubtrobot.com/en/about/news/826577556529221"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "09880",
+        "HKEX"
+      ]
+    },
+    {
+      "companyId": "harmonic-drive-systems",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.hds.co.jp/english/",
+        "https://stockanalysis.com/quote/tyo/6324/market-cap/",
+        "https://www.hds.co.jp/products/news/notice.html?dispmid=1453&itemid=499"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "6324",
+        "TSE"
+      ]
+    },
+    {
+      "companyId": "nabtesco",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.nabtesco.com/en/",
+        "https://stockanalysis.com/quote/tyo/6268/",
+        "https://www.nabtesco.com/cms/wp-content/uploads/News-Release-20260930_1_en.pdf",
+        "https://www.nabtesco.com/en/news/20260930-18516/",
+        "https://www.nabtesco.com/en/news/20260716-18113/",
+        "https://www.nabtesco.com/en/news/20260708-18193/"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "6268",
+        "TSE"
+      ]
+    },
+    {
+      "companyId": "ouster",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://ouster.com/",
+        "https://stockanalysis.com/stocks/oust/market-cap/",
+        "https://investors.ouster.com/news-releases/news-release-details/ouster-completes-business-combination-accelerate-digital-lidar",
+        "https://finance.yahoo.com/technology/ai/articles/ouster-partners-seneca-advance-autonomous-110000329.html"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "OUST",
+        "NYSE"
+      ]
+    },
+    {
+      "companyId": "siasun",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.siasun.com/about.html",
+        "https://stockanalysis.com/quote/she/300024/market-cap/"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "300024",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "hesai",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.hesaitech.com/",
+        "https://www.marketbeat.com/stocks/NASDAQ/HSAI/chart/",
+        "https://www.hesaitech.com/hesai-successfully-listed-on-the-main-board-of-the-hong-kong-stock-exchange/",
+        "https://www.hesaitech.com/hesais-jt-series-3d-lidar-revolutionizes-the-future-of-autonomous-farming/",
+        "https://www.hesaitech.com/9974-2/",
+        "https://www.hesaitech.com/cn/news/1510",
+        "https://investor.hesaitech.com/zh-hant/news-releases/news-release-details/hesai-group-reports-second-quarter-2026-unaudited-financial",
+        "https://www.hesaitech.com/hesai-showcases-kosmo-spatial-intelligence-platform-and-robotic-lidar-at-waic-2026-underscoring-its-physical-ai-vision/",
+        "https://www.hesaitech.com/cn/news/1491"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "HSAI",
+        "NASDAQ"
+      ]
+    },
+    {
+      "companyId": "robosense",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.robosense.ai/en/",
+        "https://stockanalysis.com/quote/hkg/2498/",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0305/2025030501544.pdf",
+        "https://www.robosense.ai/en/news-show-2001",
+        "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniuquqp7040556.shtml",
+        "https://finance.sina.com.cn/tech/roll/2026-09-29/doc-initnwnc2818198.shtml",
+        "https://www.jiemian.com/article/15144180.html",
+        "https://www.robosense.ai/en/news-show-1998"
+      ],
+      "evidenceMode": "snapshot-status-and-quote-url",
+      "mapping": [
+        "02498",
+        "HKEX"
+      ]
+    },
+    {
+      "companyId": "universal-robots",
+      "status": "子公司",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.universal-robots.com/",
+        "https://www.universal-robots.com/tw/news-and-media/news-center/teradyne-universal-robots-agreement-acquisition-collaborative-robots/",
+        "https://universal-robots.com/news-and-media/news-center/pending-legal-dispute-between-elite-robots-and-teradyne-robotics-resolved-by-mutual-agreement/",
+        "https://universal-robots.com/news-and-media/news-center/universal-robots-unveils-gen-7-new-platform-industrial-automation-physical-ai/"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "TER",
+        "NASDAQ",
+        "Teradyne"
+      ]
+    },
+    {
+      "companyId": "ati-industrial-automation",
+      "status": "子公司",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://ati.novanta.com/",
+        "https://investors.novanta.com/files/doc_financials/2022/ar/novanta-2022-annual-report.pdf"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "NOVT",
+        "NASDAQ",
+        "Novanta"
+      ]
+    },
+    {
+      "companyId": "gxo",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://gxo.com/",
+        "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "GXO",
+        "NYSE"
+      ]
+    },
+    {
+      "companyId": "mercado-libre",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://investor.mercadolibre.com/"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "MELI",
+        "NASDAQ"
+      ]
+    },
+    {
+      "companyId": "rivian",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://rivian.com/"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "RIVN",
+        "NASDAQ"
+      ]
+    },
+    {
+      "companyId": "sanmina",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://sanmina.com/"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "SANM",
+        "NASDAQ"
+      ]
+    },
+    {
+      "companyId": "sfa",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://sfa.co.kr/",
+        "https://www.koreajoongangdaily.com/business/sfa-signs-mou-with-rainbow-robotics-in-push-for-unmanned-factories-by-2030/12897735"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "056190",
+        "KOSDAQ"
+      ]
+    },
+    {
+      "companyId": "toyota",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://global.toyota/en/",
+        "https://www.investing.com/news/stock-market-news/toyota-estimates-factory-automation-could-cost-64-billion-per-year-from-2028-4906790",
+        "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "7203",
+        "TSE"
+      ]
+    },
+    {
+      "companyId": "coco-healthcare",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://cocohealthcare.com/",
+        "https://cocohealthcare.com/news/detail/id/159.html"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "301009",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "mercedes-benz",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://group.mercedes-benz.com/"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "MBG",
+        "XETRA"
+      ]
+    },
+    {
+      "companyId": "bmw",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.bmwgroup.com/",
+        "https://www.press.bmwgroup.com/canada/article/detail/T0456018EN/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time?language=en",
+        "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "BMW",
+        "XETRA"
+      ]
+    },
+    {
+      "companyId": "foxconn",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.honhai.com/en-us/",
+        "https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/",
+        "https://www.skild.ai/blogs/skild-crosses-100m-arr"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "2317",
+        "TWSE"
+      ]
+    },
+    {
+      "companyId": "hitachi",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://hitachi.com/",
+        "https://www.agile-robots.com/en/news/detail/agile-robots-and-hitachi-partner-on-physical-ai-for-manufacturing/"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "6501",
+        "TSE"
+      ]
+    },
+    {
+      "companyId": "byd",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.byd.com/",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032702970_c.pdf"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "002594",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "hyundai",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://www.hyundai.com/worldwide/en/",
+        "https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks/",
+        "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001260",
+        "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001225.html",
+        "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001215"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "005380",
+        "KRX"
+      ]
+    },
+    {
+      "companyId": "fedex",
+      "status": "上市",
+      "sourcePool": [
+        "https://xiaotong.me/RobotOverflow/",
+        "https://fedex.com/",
+        "https://dexterity.ai/blog/fedex-hagerstown-physical-ai-deployment"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "FDX",
+        "NYSE"
+      ]
+    },
+    {
+      "companyId": "intrinsic",
+      "status": "issuer/brand mapping",
+      "sourcePool": [
+        "https://www.intrinsic.ai/blog/posts/intrinsic-joins-google-to-accelerate-physical-ai",
+        "https://www.intrinsic.ai/blog/posts/unveiling-next-generation-solutions-built-with-intrinsic",
+        "https://www.intrinsic.ai/flowstate",
+        "https://blog.google/alphabet/intrinsic-joins-google/"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "GOOGL",
+        "NASDAQ",
+        "Alphabet"
+      ]
+    },
+    {
+      "companyId": "amazon-robotics",
+      "status": "issuer/brand mapping",
+      "sourcePool": [
+        "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "AMZN",
+        "NASDAQ",
+        "Amazon"
+      ]
+    },
+    {
+      "companyId": "br-industrial-automation",
+      "status": "issuer/brand mapping",
+      "sourcePool": [
+        "https://www.br-automation.com/en-us/products/software/mapp-technology/mapp-motion/mapp-robotics/",
+        "https://new.abb.com/news/detail/1233/abb-to-acquire-br",
+        "https://global.abb/group/en/investors/overview/acquisitions-and-disposals"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "ABBN",
+        "SIX",
+        "ABB"
+      ]
+    },
+    {
+      "companyId": "siemens",
+      "status": "上市：法兰克福/Xetra，SIE",
+      "sourcePool": [
+        "https://www.siemens.com/en-gb/campaigns/efficient-motion-control-application-examples/",
+        "https://cache.industry.siemens.com/dl/files/969/109803969/att_1322315/v1/SIMATIC_AllAboutMotionControl_V1.2_2025-03_en.pdf",
+        "https://press.siemens.com/global/en/article/press-materials-siemens-ag",
+        "https://www.siemens.com/en-us/company/",
+        "https://www.siemens.com/de-de/company/investor-relations/share-bonds-rating/basic-data-key-share-figures/"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "SIE",
+        "XETRA"
+      ]
+    },
+    {
+      "companyId": "kollmorgen",
+      "status": "issuer/brand mapping",
+      "sourcePool": [
+        "https://www.kollmorgen.com/en-us/company/about-us",
+        "https://www.kollmorgen.com/en-us/solutions/automated-guided-vehicles/building-agvs",
+        "https://www.kollmorgen.com/en-us/products/tech-sheets/tbm2g-environment-propulsion"
+      ],
+      "evidenceMode": "issuer-code-curation",
+      "mapping": [
+        "RRX",
+        "NYSE",
+        "Regal Rexnord"
+      ]
+    },
+    {
+      "companyId": "yaskawa-electric",
+      "status": "上市：东京证券交易所 6506",
+      "sourcePool": [
+        "https://www.yaskawa-global.com/company/profile/data",
+        "https://www.yaskawa-global.com/company/profile",
+        "https://www.yaskawa-global.com/ir/stocks/information"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "6506",
+        "TSE"
+      ]
+    },
+    {
+      "companyId": "moog",
+      "status": "上市：纽约证券交易所 MOG.A / MOG.B",
+      "sourcePool": [
+        "https://www.moog.com/products/controllers-drives-software.html",
+        "https://www.moog.com/markets/industrial-automation/robotics.html",
+        "https://www.moog.com/investors.html"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "MOG.A",
+        "NYSE"
+      ]
+    },
+    {
+      "companyId": "novanta-celera-motion",
+      "status": "母公司 Novanta 上市：纳斯达克 NOVT；Celera Motion 非独立上市",
+      "sourcePool": [
+        "https://novanta.com/robotics-automation/products-motion-stack/",
+        "https://www.novantaims.com/news/about/",
+        "https://investors.novanta.com/news/news-details/2026/Novanta-Announces-Financial-Results-for-the-Fourth-Quarter-and-Full-Year-2025/default.aspx",
+        "https://investors.novanta.com/overview/"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "NOVT",
+        "NASDAQ",
+        "Novanta"
+      ]
+    },
+    {
+      "companyId": "inovance",
+      "status": "上市：深交所创业板 300124",
+      "sourcePool": [
+        "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208488.PDF",
+        "https://www.inovance.com/portal/investor"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "300124",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "leadshine",
+      "status": "上市：深交所主板 002979",
+      "sourcePool": [
+        "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-23/19a98e25-26d5-4f00-a138-fcef2e67be76.PDF",
+        "https://leisai.com/index.html"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "002979",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "googol-technology",
+      "status": "上市：深交所创业板 301510",
+      "sourcePool": [
+        "https://static.cninfo.com.cn/finalpage/2026-04-29/1225273586.pdf"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "301510",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "estun",
+      "status": "上市：深交所主板 002747",
+      "sourcePool": [
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033100025_c.pdf",
+        "https://www.estun.com/about-us/"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "002747",
+        "SZSE"
+      ]
+    },
+    {
+      "companyId": "hcfa",
+      "status": "上市：上交所科创板 688320",
+      "sourcePool": [
+        "https://www.hcfa.cn/about/index.html",
+        "https://www.hcfa.cn/product/index.html",
+        "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12240408&stockid=688320"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "688320",
+        "SSE"
+      ]
+    },
+    {
+      "companyId": "delta-electronics",
+      "status": "上市：台湾证券交易所 2308",
+      "sourcePool": [
+        "https://www.deltaww.com/en-US/products/industrial-automation",
+        "https://filecenter.deltaww.com/IR/download/annual_report/2025annual.pdf",
+        "https://www.deltaww.com/en-US/investors"
+      ],
+      "evidenceMode": "explicit-basic-info-listing",
+      "mapping": [
+        "2308",
+        "TWSE"
+      ]
+    }
+  ],
+  "primaryGroupAssignments": [
+    {
+      "companyId": "nvidia",
+      "primaryGroup": "compute",
+      "originalRole": "平台",
+      "originalPrimaryEntry": "compute_power",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "google-deepmind",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "tesla-optimus",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "openai",
+      "primaryGroup": "intelligence",
+      "originalRole": "研究",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "catl",
+      "primaryGroup": "energy",
+      "originalRole": "部件与应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "qualcomm",
+      "primaryGroup": "compute",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "compute_power",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "abb-robotics",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "midea",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机与应用",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "xiaomi-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "figure-ai",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "scale-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "数据",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "unitree",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "lg-electronics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "sanhua",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "skild-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "kawasaki-robotics",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "hugging-face",
+      "primaryGroup": "intelligence",
+      "originalRole": "平台",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "tuopu",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "world-labs",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "horizon-robotics",
+      "primaryGroup": "compute",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "compute_power",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "leaderdrive",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "xpeng-iron",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "agibot",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "neura-robotics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "schaeffler",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "rainbow-robotics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "general-intuition",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "physical-intelligence",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "apptronik",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "orbbec",
+      "primaryGroup": "perception",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "perception",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "ubtech",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "harmonic-drive-systems",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "nabtesco",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "mind-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "sharpa",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "ouster",
+      "primaryGroup": "perception",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "perception",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "siasun",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "generalist-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "linkerhand",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "galbot",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "ai2-robotics",
+      "primaryGroup": "system",
+      "originalRole": "整机与软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "x2-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "整机与软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "galaxea-ai",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "agility-robotics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "limx-dynamics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "astribot",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "hesai",
+      "primaryGroup": "perception",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "perception",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "fieldai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "lightwheel",
+      "primaryGroup": "intelligence",
+      "originalRole": "数据与平台",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "sudo-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "tars-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "rhoda-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "dexterity",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "pudu-robotics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "paxini",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "tianji-robotics",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "engineai",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "robotera",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "spirit-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "humanoid",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "fourier-intelligence",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "boston-dynamics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "agile-robots",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机与软件",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "flexiv",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "robosense",
+      "primaryGroup": "perception",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "perception",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "dyna-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "the-bot-company",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "realsense",
+      "primaryGroup": "perception",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "perception",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "universal-robots",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "ati-industrial-automation",
+      "primaryGroup": "perception",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "one-x",
+      "primaryGroup": "system",
+      "originalRole": "整机与软件",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "build-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "数据",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "enchanted-tools",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "gelsight",
+      "primaryGroup": "perception",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "perception",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "genesis-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "gxo",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "kinetic-blocks",
+      "primaryGroup": "intelligence",
+      "originalRole": "数据",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "maxon",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "mercado-libre",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "monster-laundry",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "onrobot",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "psyonic",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "rivian",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "robotiq",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "sanmina",
+      "primaryGroup": "ecosystem",
+      "originalRole": "制造",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "sfa",
+      "primaryGroup": "ecosystem",
+      "originalRole": "集成",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "shadow-robot",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "standard-intelligence",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "sunday-robotics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "trossen-robotics",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机与平台",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "toyota",
+      "primaryGroup": "ecosystem",
+      "originalRole": "研究与应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "dexmal",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "coco-healthcare",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "inspire-robots",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "ace-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "mercedes-benz",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "bmw",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "foxconn",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用与制造",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "hitachi",
+      "primaryGroup": "ecosystem",
+      "originalRole": "集成与应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "noetix-robotics",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "byd",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "archon-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "hyundai",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "noematrix",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "fedex",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "wuji-robotics",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "robbyant",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "schunk",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "magiclab",
+      "primaryGroup": "system",
+      "originalRole": "整机",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "din-tai-fung",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用",
+      "originalPrimaryEntry": "learning",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "rlwrld",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "sanctuary-ai",
+      "primaryGroup": "system",
+      "originalRole": "整机与软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "curated-humanoid-product-index"
+    },
+    {
+      "companyId": "covariant",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "intrinsic",
+      "primaryGroup": "intelligence",
+      "originalRole": "平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "sereact",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "nomagic",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "mujin",
+      "primaryGroup": "intelligence",
+      "originalRole": "平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "realtime-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "micropsi-industries",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "inbolt",
+      "primaryGroup": "perception",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "perception",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "wandelbots",
+      "primaryGroup": "intelligence",
+      "originalRole": "平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "mimic-robotics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "wayve",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "waabi",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "decart",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "giga-ai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "psibot",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "unbounded-dynamics",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与整机",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "xyz-eai",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件与平台",
+      "originalPrimaryEntry": "decision",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "amazon-robotics",
+      "primaryGroup": "ecosystem",
+      "originalRole": "应用与软件",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "beckhoff",
+      "primaryGroup": "intelligence",
+      "originalRole": "控制平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "bosch-rexroth",
+      "primaryGroup": "intelligence",
+      "originalRole": "控制平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "br-industrial-automation",
+      "primaryGroup": "intelligence",
+      "originalRole": "控制平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "siemens",
+      "primaryGroup": "intelligence",
+      "originalRole": "控制平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "kollmorgen",
+      "primaryGroup": "actuation",
+      "originalRole": "部件与平台",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "elmo-motion-control",
+      "primaryGroup": "intelligence",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "galil-motion-control",
+      "primaryGroup": "intelligence",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "acs-motion-control",
+      "primaryGroup": "intelligence",
+      "originalRole": "控制平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "acontis",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "yaskawa-electric",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机与部件",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "moog",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "novanta-celera-motion",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "actuation",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "heidenhain",
+      "primaryGroup": "perception",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "perception",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "codesys-group",
+      "primaryGroup": "intelligence",
+      "originalRole": "软件",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "inovance",
+      "primaryGroup": "actuation",
+      "originalRole": "部件与整机",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "leadshine",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "googol-technology",
+      "primaryGroup": "intelligence",
+      "originalRole": "控制平台",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "estun",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机与部件",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "hcfa",
+      "primaryGroup": "actuation",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "control",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "delta-electronics",
+      "primaryGroup": "ecosystem",
+      "originalRole": "整机与部件",
+      "originalPrimaryEntry": "body",
+      "assignmentBasis": "application-manufacturing-or-industrial-robot-role"
+    },
+    {
+      "companyId": "dh-robotics",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "original-business-role"
+    },
+    {
+      "companyId": "brainco",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "curated-core-product-role"
+    },
+    {
+      "companyId": "wonik-robotics",
+      "primaryGroup": "hand",
+      "originalRole": "部件",
+      "originalPrimaryEntry": "hand",
+      "assignmentBasis": "original-business-role"
+    }
+  ],
+  "omittedTopicLinks": [
+    {
+      "company_id": "abb-robotics",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "工业机械臂、机器人控制器与工艺集成"
+    },
+    {
+      "company_id": "kawasaki-robotics",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "工业机械臂与任务专用控制"
+    },
+    {
+      "company_id": "rainbow-robotics",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "协作机械臂与人形运动系统"
+    },
+    {
+      "company_id": "siasun",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "工业机器人与生产系统集成"
+    },
+    {
+      "company_id": "tianji-robotics",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "全关节力矩感知与仿人力控臂"
+    },
+    {
+      "company_id": "agile-robots",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "力敏感机械臂与智能工业操作"
+    },
+    {
+      "company_id": "flexiv",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "力控为核心的自适应机械臂"
+    },
+    {
+      "company_id": "universal-robots",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "可编程协作机械臂与末端生态"
+    },
+    {
+      "company_id": "trossen-robotics",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "研究机械臂与遥操作学习平台"
+    },
+    {
+      "company_id": "intrinsic",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "工业机器人能力组合与应用开发"
+    },
+    {
+      "company_id": "yaskawa-electric",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "工业机器人与伺服运动体系"
+    },
+    {
+      "company_id": "inovance",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "工业控制与机器人运动部件"
+    },
+    {
+      "company_id": "estun",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "机器人本体、专用控制器与伺服"
+    },
+    {
+      "company_id": "delta-electronics",
+      "topic_id": "body.fixed",
+      "association": "capability",
+      "explanation": "机器人与自动化运动平台"
+    }
+  ],
+  "liveListingEvidence": {
+    "unitree": [
+      "https://www.sse.com.cn/star/market/stocklist/info/overview/index.shtml?COMPANY_CODE=688836",
+      "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml"
+    ],
+    "universal-robots": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0000950170-25-023784/ter-ex21_1.htm",
+    "ati-industrial-automation": "https://ati.novanta.com/about/",
+    "gxo": "https://investors.gxo.com/news-releases/news-release-details/gxo-signs-industry-first-multi-year-agreement-agility-robotics/"
+  },
+  "topicEnrichmentSources": {
+    "paxini": [
+      "https://www.paxini.com/cn/"
+    ],
+    "nvidia": [
+      "https://www.nvidia.com/en-us/ai/cosmos/"
+    ],
+    "google-deepmind": [
+      "https://deepmind.google/models/genie/"
+    ],
+    "one-x": [
+      "https://www.1x.tech/discover/redwood-ai-world-model"
+    ],
+    "world-labs": [
+      "https://www.worldlabs.ai/labs/showcase"
+    ]
+  }
+}

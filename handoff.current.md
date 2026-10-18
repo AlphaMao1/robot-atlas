@@ -1,37 +1,37 @@
-# 当前交接 · 2026-10-17
+# 当前交接 · 2026-10-18
 
-## Current Objective
-保持v8.2已定视觉与功能，转入机器人图谱小红书内容制作。当前已整理约50秒路线、大纲和录屏准备，下一步写完整脚本。其他Agent也可按用户后续指令修产品。
+## 当前目标与完成状态
+用户授权在现有3D副本完成产业图谱与整机结构重分，目标读者为关注股票、希望看懂公司业务和技术差异的非技术读者。产业图谱已获用户认可；随后用户确认以 Mechanical Watch 为视觉参考 B，调整界面、卡片和配色。视频提纲已按用户指定主干整理为 content/talking_outline_v5.md，待用户确认；用户自行录屏讲解。
 
-## Working Surface
-本GitHub仓库根目录就是可运行页面；content/保存可携带的研究与内容工作区。无需访问原本机路径或Drive下载才能运行。
+## 工作副本
+`robot-atlas-3d`，分支 `codex/full-3d-atlas`，基线 `83eac685ae271ce8e280d4fac1efe1994769ba15`。本地 http://127.0.0.1:8803/ 。原本地 `robot-atlas` 未改；3D 版交接入口为 [https://github.com/AlphaMao1/robot-atlas/tree/codex/full-3d-atlas](https://github.com/AlphaMao1/robot-atlas/tree/codex/full-3d-atlas)。用户已明确授权提交和推送到现有私有仓库的新分支，保留原 main。
 
-## Source Of Truth
-confirmed：根目录产品、AUTOPLAY_UPDATE.md、content/content_plan.md和脚本规范；计划中的标题和50秒结构是策划建议，尚未成为用户确认稿。
+## 本轮视觉方向
+参考 B：https://ciechanow.ski/mechanical-watch/ 。用户后续明确整体呈现正常，要求只精修边框、组件样式与字体，保留布局和整体配色。当前 detail-polish-2 统一轻边框与 5–7px 控件圆角、搜索框与工具组、播放主按钮、选中技术标签、Logo 容器与标题字重。机器人几何、公司业务数据、三栏结构不变；精修前备份在忽略目录 .build/detail-refinement-before/。
 
-## Current State
-153家公司、27技术主题、350公司技术关联、9导航入口；整机集合58家加3家配套公司。内容有大纲与R01–R07录屏准备，没有正式脚本、配音、录屏和成片。
+## 当前实现
+- 三栏联动：机器人、公司网络、公司资料。公司全景/机器人两个专注视图。
+- 8技术入口、27主题、153家公司、339技术关联、20官方来源公司关系。
+- 网络另有“应用与制造”聚类，区分整机、技术供给和应用客户。整机入口29家；帕西尼可同时连接手/触觉/整机。
+- 公司名、Logo、一句话业务、上市主体/代码、能力入口直接在主画面；支持名称/代码/技术搜索、56家上市相关筛选、最多3家公司业务比较。
+- 111家公司关联本地真实Logo/官方图标；其余42家保留名称与首字。
+- 同一整机保留移动形态、右手路线与减速器路线。轮式、轮足滚动与地面相对位移一致；固定式是头胸双臂作业体。
+- 结构展开、内部观察与时间播放独立；内部和展开平滑过渡；控件高度从三维取景区域扣除，轮子完整可见。
+- 大脑与控制分“运行控制”“训练与开发”；世界模型、规划、协调、驱动、训练各有对应演示；感知覆盖环境、触觉/受力、本体。
 
-## Locked Decisions
-保留浅色Anatomy风格；自动动画、可暂停；无拖关节、无整机爆炸；整机厂商独立；以技术路线为核心，型号非重点；主界面不反复强调依据边界。内容为非商单个人作品。
+## 关键模块
+`src/app-ui.js` / `src/atlas.css` / `index.html`：主界面、搜索、资料和比较。
+`src/network-view.js`：SVG网络、关系、筛选局部图、键盘/拖动/缩放。
+`src/topics.js`：8组27主题及各类展示方式。
+`src/scene.js` / `src/assembly.js` / `src/flow.js`：镜头、保留配置的整机、控制及感知流程。
+`content/data/company-network.json` / `src/company-network-data.js`：网络运行数据。
+`tools/build-company-network.mjs`、`tools/sync-runtime-navigation.mjs`：网络和导航的可复现同步。
+`docs/3d/company-network-audit.md`、`company-network-provenance.json`、`logo-audit.md`：后台来源与原始关系审计。
 
-## Pending Inputs And Open Questions
-公开在线访问入口尚未确定；本仓库私有，云端Agent需现有GitHub权限。无真机性能验收。完整脚本完成后交Alain确认。
+## 验证
+浏览器实际点开27主题，检查公司节点与身体联动、股票代码搜索、上市筛选、双公司比较、资料来源；当前浏览器无error/warn。截图见screenshots/industry-linked.png与industry-network.png。
+`node tools/verify-network.mjs`通过；本轮几何回归与新装配/平滑状态/轮转关系定向检查通过。细节见docs/3d/verification.md顶部本轮记录。
 
-## Important Paths
-产品：index.html/app.js/robot.mjs/draw.js/data.js；当前计划：content/content_plan.md；录屏：content/recording_plan.md；资料：content/data/；规范：content/workflow/xhs-content-forge/references/video-script-standard.md。
-
-## Skills And Tools To Load
-仓库内规范是可携带副本；本机可用xhs-content-forge/writing-style-engine/screen-tutorial-video，但云端不得假设已安装。普通静态服务器与Node即可运行现有检查。
-
-## Verification State
-原产品检查记录在docs/verification/。本次GitHub迁移保持运行文件字节不变；迁移后的语法和几何检查结果见迁移回执。尚无成片检查。
-
-## Next Safe Step
-内容Agent：打开页面走手部→腱绳/连杆→公司卡→档案，按计划写50秒3x4脚本与十二列分镜。产品Agent：依用户新反馈修改必要文件并复测。
-
-## Stop Conditions
-不恢复拖动/爆炸，不重做已定视觉，不把153家写成全部整机厂，不擅自公开/部署/发布，不删除他人工作。没有用户新指令时不扩大到补全全部研究空缺。
-
-## Startup Prompt
-见docs/AGENT_PROMPT.md。返回任务分支、commit/PR或patch，附改动和验证，不仅返回ZIP。私有仓库无法读取时报告具体权限问题，不能凭旧聊天猜新版本。
+## 保持的约定
+前台使用正向业务和原理说明；数据口径、审计和模型精度留在后台文档。原始公司研究profiles保持不变；本轮关系做了定点官方核验，上市字段大部分继承研究快照，未进行行情更新。模型为程序化原理动画，不冒充厂商CAD或动力学仿真。
+不要将产品做成视频单线叙事。后续按用户看效果后的反馈局部修改。本轮提交/推送已有明确授权；后续新任务按新授权范围执行。

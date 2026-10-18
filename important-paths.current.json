@@ -1,20 +1,20 @@
 {
-  "handoff_version": 2,
-  "updated_at": "2026-10-17",
+  "handoff_version": 5,
+  "updated_at": "2026-10-18",
   "project_root": ".",
   "primary_handoff_doc": "handoff.current.md",
-  "current_objective": "v8.2产品维护与小红书内容接续",
+  "current_objective": "浅色机械插画界面与3D产业图谱交付",
   "status": {
-    "stage": "outline_ready",
-    "next_action": "按content/content_plan.md写完整脚本",
+    "stage": "style_b_ready",
+    "next_action": "用户体验新界面并确认v5操作提纲",
     "blockers": []
   },
   "startup_order": [
     "README.md",
     "AGENTS.md",
     "handoff.current.md",
-    "content/content_plan.md",
-    "content/recording_plan.md"
+    "docs/3d/verification.md",
+    "docs/3d/company-network-audit.md"
   ],
-  "canonical_storage": "github"
+  "canonical_storage": "https://github.com/AlphaMao1/robot-atlas/tree/codex/full-3d-atlas"
 }
