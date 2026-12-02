@@ -36,4 +36,4 @@ node geometry-regression.mjs
 
 Visual inspiration draws from [Robot Overflow](https://xiaotong.me/RobotOverflow/) and [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy). Source citations remain attached to each company dossier; technical links do not imply confirmed commercial supply relationships.
 
-Released under the [MIT License](LICENSE).
+Companion interactive exhibit to **[AlphaMao-technology-mapping](https://github.com/AlphaMao1/AlphaMao-technology-mapping)** · More systems at [github.com/AlphaMao1](https://github.com/AlphaMao1) · Released under the [MIT License](LICENSE).

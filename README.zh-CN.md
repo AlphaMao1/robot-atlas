@@ -35,4 +35,4 @@ node geometry-regression.mjs
 
 内容灵感参考 [Robot Overflow](https://xiaotong.me/RobotOverflow/)，视觉参考 [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)。公司资料来源保留在档案数据中；技术关联不自动代表商业供应关系。
 
-本仓库代码采用 [MIT License](LICENSE) 开源。
+配套开源技术图谱方法论引擎见 **[AlphaMao-technology-mapping](https://github.com/AlphaMao1/AlphaMao-technology-mapping/blob/main/README.zh-CN.md)** · 更多项目见 [github.com/AlphaMao1](https://github.com/AlphaMao1) · [MIT License](LICENSE)。
