@@ -1,22 +1,22 @@
-# Robot Atlas
+# Robot Atlas · 机器人技术与公司图谱
 
-**English** | [简体中文](README.zh-CN.md)
+**简体中文** | [English](README.en.md)
 
-**Live Interactive Atlas**: <https://alphamao1.github.io/robot-atlas/>
+**在线交互浏览**：<https://alphamao1.github.io/robot-atlas/>
 
-An interactive 2D technical-route and company lineage map for robotics and embodied AI — covering **153 companies and organizations**, **27 technology themes**, and **350 company-to-technology links** with zero frontend build dependencies.
+浅色 Anatomy 风格的二维交互式机器人产业图谱，按机械部位、技术路线、公司卡与完整档案逐层展开。收录 **153 家公司与机构**、**27 项技术主题**与 **350 条公司-技术关联**，零前端构建依赖。
 
-![Robot Atlas Overview](content/assets/v8.2-system.png)
+![机器人技术与公司图谱预览](content/assets/v8.2-system.png)
 
-## Run Locally
+## 本地运行
 
 ```bash
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8000/`. No Node build step required.
+打开 `http://127.0.0.1:8000/` 即可浏览，无需前端打包编译。
 
-## Verification
+## 回归检查
 
 ```bash
 node --check app.js
@@ -25,15 +25,14 @@ node --check robot.mjs
 node geometry-regression.mjs
 ```
 
-## Repository Structure
+## 目录说明
 
-- `index.html`, `style.css`, `app.js`, `draw.js`, `data.js`, `robot.mjs`, `logos.js` — Standalone interactive web application
-- `kit/` & `logos/` — Rendering primitives and organization badges
-- `content/data/` — Structured company cards, dossiers, and technology link tables
-- `content/assets/` — System preview assets
+- 根目录 `index.html`、`app.js`、`draw.js`、`data.js`、`robot.mjs`、`kit/`、`logos/` — 可直接运行的完整交互网页应用
+- `content/data/` — 153 家公司卡片、详细档案与技术主题关联数据
+- `content/assets/` — 展示预览图
 
-## Credits & License
+## 来源与开源协议
 
-Visual inspiration draws from [Robot Overflow](https://xiaotong.me/RobotOverflow/) and [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy). Source citations remain attached to each company dossier; technical links do not imply confirmed commercial supply relationships.
+内容灵感参考 [Robot Overflow](https://xiaotong.me/RobotOverflow/)，视觉参考 [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)。公司资料来源保留在档案数据中；技术关联不自动代表商业供应关系。
 
-Companion interactive exhibit to **[AlphaMao-technology-mapping](https://github.com/AlphaMao1/AlphaMao-technology-mapping)** · More systems at [github.com/AlphaMao1](https://github.com/AlphaMao1) · Released under the [MIT License](LICENSE).
+配套开源技术图谱方法论引擎见 **[AlphaMao-technology-mapping](https://github.com/AlphaMao1/AlphaMao-technology-mapping)** · 更多项目见 [github.com/AlphaMao1](https://github.com/AlphaMao1) · [MIT License](LICENSE)。
