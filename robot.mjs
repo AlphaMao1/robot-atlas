@@ -935,20 +935,23 @@ const DYN = {
   gripR: (o) => gripperItems('hand', o.grip ?? .3),
   chestPanel: (o) => { const dy = 120 * (o.panel || 0), F = frY([0, 88 + dy, 0]);
     put('chestpanel', [0, 96 + dy, 1300], S(G.prismOf(F, PLATE, 0, 14, P), { tone: 'hi' }) + boltsAt([[-120, 103 + dy, 1400], [120, 103 + dy, 1400], [-80, 103 + dy, 1180], [80, 103 + dy, 1180]], 2.6) + L(k.pathOf(scalePoly(PLATE, .9, 1290).map(([z, x]) => at([x, 102.5 + dy, z])), true), { tone: 'faint' }), 8, 170); },
-  wheelR: () => legWheel(1), wheelL: () => legWheel(-1),
-  base: () => wheelBase(), pedestal: () => pedestalBase(), worktable: () => workTable(),
+  wheelR: (o) => legWheel(1, o.roll || 0), wheelL: (o) => legWheel(-1, o.roll || 0),
+  base: (o) => wheelBase(o.roll || 0), pedestal: () => pedestalBase(), worktable: () => workTable(),
 };
-function legWheel(sx) { // hub-motor wheel replacing the foot, axle on the ankle pivot
+const wpt = (F, s_, r, t) => { const rd = G.radialOf(F, t); return [0, 1, 2].map((i) => F.o[i] + F.a[i] * s_ + r * rd[i]); };
+// rolling marks: a hub spoke + a tyre tread mark at angle `roll`, so rotation reads even though the wheel is round
+const rollMarks = (F, s_, rHub, rTyre, roll, sx) => { const t = -sx * roll; return L(k.pathOf([wpt(F, s_, 10, t), wpt(F, s_, rHub, t)].map(at)), { tone: 'red' }) + L(k.pathOf([wpt(F, s_ - 2, rTyre - 14, t), wpt(F, s_ - 2, rTyre - 1, t)].map(at)), { tone: 'red' }); };
+function legWheel(sx, roll = 0) { // hub-motor wheel replacing the foot, axle on the ankle pivot
   const c = [sx * 96, 0, 92], F = frX(ad(c, [-sx * 34, 0, 0]), sx), g = 'wheel';
-  put(g, c, S(G.solidOf([[0, 70], [4, 92, 1], [64, 92, 1], [68, 70]], F, P), { ...BLK, inner: L(G.ribsOf(F, 6, 62, 92, 44, P), { tone: 'mid' }) }) + S(G.disc(68, 74, 56, F, P), { tone: 'hi' }) + Dt(G.dotsOf(frX(ad(c, [sx * 40, 0, 0]), sx), 0, 42, 10, P, { all: true }), { size: 2.6, tone: 'hi' }) + S(G.disc(74, 82, 18, F, P), { ...BLK }), 2, 92);
+  put(g, c, S(G.solidOf([[0, 70], [4, 92, 1], [64, 92, 1], [68, 70]], F, P), { ...BLK, inner: L(G.ribsOf(F, 6, 62, 92, 44, P), { tone: 'mid' }) }) + S(G.disc(68, 74, 56, F, P), { tone: 'hi' }) + Dt(G.dotsOf(frX(ad(c, [sx * 40, 0, 0]), sx), 0, 42, 10, P, { all: true, phase: -sx * roll }), { size: 2.6, tone: 'hi' }) + S(G.disc(74, 82, 18, F, P), { ...BLK }) + rollMarks(F, 68.5, 54, 92, roll, sx), 2, 92);
   put(g, ad(c, [0, -20, 70]), S(G.prismOf(frX(ad(c, [-sx * 40, 0, 0]), sx), [[-26, 0], [26, 0], [16, 120], [-16, 120]].map(([y, z]) => [z * 0 + y, z]).map(([u, v]) => [v * 0 + u, v]), 0, 8, P), { tone: 'hi' }), 1, 60);
 }
-function wheelBase() { // mobile base under the pelvis: chassis, drive wheels, casters, lidar, lift column to the hip yoke
+function wheelBase(roll0 = 0) { const roll = roll0 * 92 / 100; // mobile base under the pelvis: chassis, drive wheels, casters, lidar, lift column to the hip yoke
   const g = 'base', ch = { x: -200, y: -170, w: 400, d: 340, r: 100 };
   put(g, [0, 0, 120], S(K.slabOf(ch, 50, 130, P, 12, 2.2), { tone: 'hi', inner: L(K.sideSeam(ch, 130, P, 12), { tone: 'mid' }) }) + L(K.planOutline(k.insetPlan(ch, 26), 180, P, 12), { tone: 'faint' }), -20, 220);
   put(g, [0, 0, 36], S(K.slabOf(k.insetPlan(ch, 10), 18, 32, P, 12, 1), { ...BLK }), -25, 210);
   for (const sx of [-1, 1]) { const c = [sx * 206, 0, 100], F = frX(ad(c, [-sx * 30, 0, 0]), sx);
-    put(g, c, S(G.solidOf([[0, 74], [4, 100, 1], [56, 100, 1], [60, 74]], F, P), { ...BLK, inner: L(G.ribsOf(F, 6, 54, 100, 44, P), { tone: 'mid' }) }) + S(G.disc(60, 66, 56, F, P), { tone: 'hi' }) + Dt(G.dotsOf(frX(ad(c, [sx * 36, 0, 0]), sx), 0, 42, 8, P, { all: true }), { size: 2.6, tone: 'hi' }), sx * 30, 100); }
+    put(g, c, S(G.solidOf([[0, 74], [4, 100, 1], [56, 100, 1], [60, 74]], F, P), { ...BLK, inner: L(G.ribsOf(F, 6, 54, 100, 44, P), { tone: 'mid' }) }) + S(G.disc(60, 66, 56, F, P), { tone: 'hi' }) + Dt(G.dotsOf(frX(ad(c, [sx * 36, 0, 0]), sx), 0, 42, 8, P, { all: true, phase: -sx * roll }), { size: 2.6, tone: 'hi' }) + rollMarks(F, 60.5, 54, 100, roll, sx), sx * 30, 100); }
   for (const sy of [-1, 1]) { const c = [0, sy * 136, 26]; put(g, c, S(G.disc(-14, 14, 24, frX(ad(c, [0, 0, 0])), P), { ...BLK }), sy * 5 - 22, 26); }
   const Fl = frZ([0, 120, 180]);
   put(g, [0, 120, 210], S(G.solidOf([[0, 36], [8, 38, 1], [46, 36, 1], [50, 28], [62, 28]], Fl, P), { ...BLK, inner: L(G.arcOf(Fl, 28, 37, P), { tone: 'mid' }) }), 10, 38);
@@ -1016,7 +1019,7 @@ const PEND = new Map();
 export let onBuilt = null; export const setOnBuilt = (fn) => { onBuilt = fn; };
 function queueBuild(key, name, Mq, o) {
   if (PEND.has(key)) return;
-  PEND.set(key, { name, Mq, o: { handMode: o.handMode, curl: o.curl && o.curl.slice(), grip: o.grip, panel: o.panel } });
+  PEND.set(key, { name, Mq, o: { handMode: o.handMode, curl: o.curl && o.curl.slice(), grip: o.grip, panel: o.panel, roll: o.roll } });
   if (PEND.size === 1) pumpBuild();
 }
 export const pendingBuilds = () => PEND.size;
@@ -1039,7 +1042,7 @@ export function posedItems(q, o = {}) {
     if (op <= .005) continue;
     const M = segXF(J, name, mod), Mq = segXF(Jq, name, mod, true);
     const fi = name.startsWith('handF') ? +name[5] : -1;
-    const args = name === 'handP' ? hmode(o) : fi >= 0 ? hmode(o) + (o.curl?.[fi] ?? .3).toFixed(3) : name === 'gripR' ? (o.grip ?? .3).toFixed(3) : name === 'chestPanel' ? (o.panel || 0).toFixed(3) : '';
+    const args = name === 'handP' ? hmode(o) : fi >= 0 ? hmode(o) + (o.curl?.[fi] ?? .3).toFixed(3) : name === 'gripR' ? (o.grip ?? .3).toFixed(3) : name === 'chestPanel' ? (o.panel || 0).toFixed(3) : (name === 'wheelR' || name === 'wheelL' || name === 'base') ? (o.roll || 0).toFixed(3) : '';
     const key = name + '|' + rk(Mq) + '|' + args;
     let c = CACHE.get(key);
     if (o.warm) { if (!c) { if (performance.now() - t0 > o.budget) return null; buildSeg(key, name, Mq, o); } continue; }
